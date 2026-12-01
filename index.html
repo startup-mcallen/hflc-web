@@ -70,7 +70,8 @@ html[lang=en] .langsw .l-en,html[lang=es] .langsw .l-es{font-weight:800;opacity:
 
 /* hero */
 .hero{padding:clamp(48px,7vw,92px) 0 clamp(40px,6vw,72px);text-align:center}
-.hero h1{max-width:19ch;margin:0 auto .35em}
+.hero h1{max-width:none;margin:0 auto .35em}
+.hero h1 span{display:block}
 .hero .sub{margin:0 auto}
 .showcase{margin-top:clamp(40px,6vw,64px)}
 .tabs{display:inline-flex;gap:4px;padding:5px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);margin-bottom:18px;max-width:100%}
@@ -228,6 +229,7 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
   .brand .t1{font-size:9.5px}
   .brand .t2{font-size:17px}
   h1{font-size:clamp(32px,9vw,40px)}
+  .hero h1 span{display:inline}
   .tabs{display:flex;width:100%}
   .tabs button{flex:1;justify-content:center;padding:0 6px;font-size:13px}
   .tabs button svg{display:none}
@@ -272,7 +274,7 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
   <div class="hero">
     <div class="wrap">
       <span class="pill"><span class="d"></span>Learn · Serve · Lead</span>
-      <h1 data-t="heroTitle">Investing in Hidalgo County's next generation of leaders</h1>
+      <h1 id="heroTitle"><span>Investing in</span> <span>Hidalgo County's</span> <span>next generation of leaders</span></h1>
       <p class="sub" data-t="heroLead">A county-led civic leadership initiative connecting young adults to local government, public service and opportunity across the Rio Grande Valley.</p>
       <div class="actions">
         <a class="btn primary" href="#contact" data-t="getInvolved">Get involved</a>
@@ -453,7 +455,7 @@ const srcColor = s => (SRC[s] || {}).color || "#7a8394";
 const srcName = s => (SRC[s] || {}).name || s;
 const T = {
  es: {
-  heroTitle:"Invirtiendo en la próxima generación de líderes del condado de Hidalgo",
+  heroTitle:"Invirtiendo en la próxima|generación de líderes|del condado de Hidalgo",
   heroLead:"Una iniciativa cívica de liderazgo dirigida por el condado que conecta a los jóvenes adultos con el gobierno local, el servicio público y las oportunidades en todo el Valle del Río Grande.",
   getInvolved:"Participa", learnMore:"Conoce más del Consejo", meetCouncil:"Conoce al Consejo",
   tabVideo:"Presentación", tabEvents:"Eventos del Valle", tabInit:"Iniciativas",
@@ -499,6 +501,7 @@ const T = {
   videoSoon:"Video de presentación · próximamente", introLabel:"Presentación del HCFLC"
  },
  en: {
+  heroTitle:"Investing in|Hidalgo County's|next generation of leaders",
   nav_home:"Home", nav_about:"About", nav_council:"Our Council", nav_calendar:"Calendar", nav_initiatives:"Initiatives", nav_transparency:"Transparency", nav_contact:"Contact",
   officers:"Officers", members:"Council members", nameSoon:"Name to be confirmed",
   all:"All", today:"Today", noEvents:"No events on this day.", noUpcoming:"No upcoming events.", allDay:"All day", details:"Details",
@@ -585,6 +588,7 @@ function renderStatic(){
   document.documentElement.lang = lang;
   $("#lang").setAttribute("aria-checked", lang === "es");
   document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t(el.dataset.t); });
+  $("#heroTitle").innerHTML = t("heroTitle").split("|").map(x => `<span>${esc(x)}</span>`).join(" ");
   document.querySelectorAll("[data-flc]").forEach(a => a.href = S.flcConnect || "#");
   $("#yr").textContent = new Date().getFullYear();
 
