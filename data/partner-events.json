@@ -1,14 +1,43 @@
 {
- "updated": "2026-11-30T23:00-06:00",
- "feeds": [],
+ "updated": "2026-11-30T23:47-06:00",
+ "feeds": [
+  {
+   "source": "wfs",
+   "name": "Workforce Solutions",
+   "ok": false
+  },
+  {
+   "source": "explore",
+   "name": "Explore McAllen",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "source": "experience",
+   "name": "Experience McAllen",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "source": "mcchamber",
+   "name": "McAllen Chamber of Commerce",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "source": "heywago",
+   "name": "Hey Wago",
+   "ok": false
+  }
+ ],
  "events": [
   {
    "title": "Taylor and Taylor Global Consulting Inc. – Ribbon Cutting",
    "start": "2026-12-01T16:00:00-06:00",
    "end": "2026-12-01T17:00:00-06:00",
    "allDay": false,
-   "location": "McAllen",
-   "url": "https://mcallenchamber.com/news-events/calendar/",
+   "location": "7017 N 10th St., Suite 300, McAllen, Tx 78504, McAllen",
+   "url": "https://mcallenchamber.com/event/taylor-and-taylor-global-consulting-inc-ribbon-cutting/",
    "source": "mcchamber"
   },
   {
@@ -16,17 +45,17 @@
    "start": "2026-12-01T18:00:00-06:00",
    "end": "2026-12-01T19:00:00-06:00",
    "allDay": false,
-   "location": "McAllen",
-   "url": "https://mcallenchamber.com/news-events/calendar/",
+   "location": "2800 Buddy Owens Blvd., McAllen Tx, McAllen",
+   "url": "https://mcallenchamber.com/event/luxor-plaza-ribbon-cutting/",
    "source": "mcchamber"
   },
   {
-   "title": "René Vaca & That Mexican OT in McAllen",
+   "title": "René Vaca & That Mexican OT in McAllen | Dec. 1, 2026",
    "start": "2026-12-01T20:00:00-06:00",
-   "end": "",
+   "end": "2026-12-01T20:00:00-06:00",
    "allDay": false,
-   "location": "McAllen Performing Arts Center",
-   "url": "https://experiencemcallen.com/events/",
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/rene-vaca-that-mexican-ot-mcallen-2026/",
    "source": "experience"
   },
   {
@@ -34,63 +63,504 @@
    "start": "2026-12-02T09:00:00-06:00",
    "end": "2026-12-02T11:00:00-06:00",
    "allDay": false,
-   "location": "McAllen",
-   "url": "https://mcallenchamber.com/news-events/calendar/",
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2026-12-02/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "December Good Day Luncheon",
+   "start": "2026-12-03T11:30:00-06:00",
+   "end": "2026-12-03T13:00:00-06:00",
+   "allDay": false,
+   "location": "Embassy Suites Convention Center, McAllen",
+   "url": "https://mcallenchamber.com/event/december-good-day-luncheon/",
    "source": "mcchamber"
   },
   {
    "title": "Frost Cookies with Santa",
    "start": "2026-12-05T10:00:00-06:00",
-   "end": "",
+   "end": "2026-12-05T12:00:00-06:00",
    "allDay": false,
-   "location": "Brownsville Financial Center",
-   "url": "https://www.exploremcallen.com/events-calendar/",
+   "location": "Brownsville Financial Center, Brownsville",
+   "url": "https://www.exploremcallen.com/event/frost-cookies-with-santa/",
    "source": "explore"
   },
   {
-   "title": "Storytelling & Influence Masterclass",
+   "title": "Storytelling & Influence Masterclass | McAllen – Be Seen. Be Heard. Be Remembered. Be Too Much.",
    "start": "2026-12-08T18:00:00-06:00",
-   "end": "",
+   "end": "2026-12-08T20:30:00-06:00",
    "allDay": false,
-   "location": "Cambria Hotel Convention Center, McAllen",
-   "url": "https://www.exploremcallen.com/events-calendar/",
+   "location": "Cambria Hotel Convention Center",
+   "url": "https://www.exploremcallen.com/event/storytelling-influence-masterclass-mcallen-be-seen-be-heard-be-remembered-be-too-much/",
    "source": "explore"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2026-12-09T09:00:00-06:00",
+   "end": "2026-12-09T10:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2026-12-09/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Fizz the Season",
+   "start": "2026-12-10T17:30:00-06:00",
+   "end": "2026-12-10T21:00:00-06:00",
+   "allDay": false,
+   "location": "1200 Ash Avenue McAllen TX 78501, McAllen",
+   "url": "https://mcallenchamber.com/event/fizz-the-season/",
+   "source": "mcchamber"
   },
   {
    "title": "Comedian DoKnow & Friends LIVE",
    "start": "2026-12-11T18:00:00-06:00",
-   "end": "",
+   "end": "2026-12-11T19:00:00-06:00",
    "allDay": false,
    "location": "Cine El Rey Theatre, McAllen",
-   "url": "https://www.exploremcallen.com/events-calendar/",
+   "url": "https://www.exploremcallen.com/event/comedian-doknow-friends-live/",
    "source": "explore"
   },
   {
-   "title": "The Nutcracker – Rio Grande Valley Ballet",
+   "title": "The Nutcracker in McAllen 2026 | Rio Grande Valley Ballet",
    "start": "2026-12-12T15:00:00-06:00",
-   "end": "",
+   "end": "2026-12-12T17:00:00-06:00",
    "allDay": false,
-   "location": "McAllen Performing Arts Center",
-   "url": "https://experiencemcallen.com/events/",
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/the-nutcracker-rio-grande-valley-ballet-mcallen-2026/2026-12-12/",
    "source": "experience"
   },
   {
-   "title": "The Nutcracker – Rio Grande Valley Ballet",
+   "title": "The Nutcracker in McAllen 2026 | Rio Grande Valley Ballet",
    "start": "2026-12-13T15:00:00-06:00",
-   "end": "",
+   "end": "2026-12-13T17:00:00-06:00",
    "allDay": false,
-   "location": "McAllen Performing Arts Center",
-   "url": "https://experiencemcallen.com/events/",
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/the-nutcracker-rio-grande-valley-ballet-mcallen-2026/2026-12-13/",
    "source": "experience"
   },
   {
-   "title": "Legally Blonde – The Musical",
-   "start": "2027-04-18T19:00:00-05:00",
-   "end": "",
+   "title": "Winter Nights With Matteo Bocelli",
+   "start": "2026-12-19T20:00:00-06:00",
+   "end": "2026-12-19T20:00:00-06:00",
    "allDay": false,
-   "location": "McAllen",
-   "url": "https://www.exploremcallen.com/events-calendar/",
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/matteo-bocelli-mcallen-2026/",
+   "source": "experience"
+  },
+  {
+   "title": "A Celtic Christmas",
+   "start": "2026-12-20T16:00:00-06:00",
+   "end": "2026-12-20T17:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://www.exploremcallen.com/event/a-celtic-christmas/",
    "source": "explore"
+  },
+  {
+   "title": "A Celtic Christmas | McAllen Performing Arts Center",
+   "start": "2026-12-20T16:00:00-06:00",
+   "end": "2026-12-20T16:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/a-celtic-christmas-mcallen-2026/",
+   "source": "experience"
+  },
+  {
+   "title": "Nutcracker Magical Christmas Ballet",
+   "start": "2026-12-28T15:00:00-06:00",
+   "end": "2026-12-28T17:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://www.exploremcallen.com/event/nutcracker-magical-christmas-ballet/2026-12-28/1/",
+   "source": "explore"
+  },
+  {
+   "title": "Nutcracker Magical Christmas Ballet",
+   "start": "2026-12-28T19:00:00-06:00",
+   "end": "2026-12-28T21:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://www.exploremcallen.com/event/nutcracker-magical-christmas-ballet/2026-12-28/2/",
+   "source": "explore"
+  },
+  {
+   "title": "Nutcracker Magical Christmas Ballet | McAllen 2026",
+   "start": "2026-12-28T19:00:00-06:00",
+   "end": "2026-12-28T19:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/nutcracker-magical-christmas-ballet-2/",
+   "source": "experience"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-01-06T09:00:00-06:00",
+   "end": "2027-01-06T11:00:00-06:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-01-06/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-01-13T09:00:00-06:00",
+   "end": "2027-01-13T10:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-01-13/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Winter Texan Expo 2027 in McAllen, TX",
+   "start": "2027-01-19T09:00:00-06:00",
+   "end": "2027-01-19T15:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/winter-texan-expo-mcallen-2027/2027-01-19/",
+   "source": "experience"
+  },
+  {
+   "title": "Winter Texan Expo 2027 in McAllen, TX",
+   "start": "2027-01-20T09:00:00-06:00",
+   "end": "2027-01-20T15:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/winter-texan-expo-mcallen-2027/2027-01-20/",
+   "source": "experience"
+  },
+  {
+   "title": "Waitress LIVE!",
+   "start": "2027-01-26T19:30:00-06:00",
+   "end": "2027-01-26T21:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://www.exploremcallen.com/event/waitress-live/",
+   "source": "explore"
+  },
+  {
+   "title": "Waitress  | McAllen Performing Arts | January 26, 2027",
+   "start": "2027-01-26T19:30:00-06:00",
+   "end": "2027-01-26T19:30:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/waitress-musical-mcallen/",
+   "source": "experience"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-02-03T09:00:00-06:00",
+   "end": "2027-02-03T11:00:00-06:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-02-03/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-02-10T09:00:00-06:00",
+   "end": "2027-02-10T10:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-02-10/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-03-03T09:00:00-06:00",
+   "end": "2027-03-03T11:00:00-06:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-03-03/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "World Ballet Company: The Sleeping Beauty with Live Orchestra | McAllen 2027",
+   "start": "2027-03-07T18:00:00-06:00",
+   "end": "2027-03-07T18:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/sleeping-beauty-ballet-mcallen-2027/",
+   "source": "experience"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-03-10T09:00:00-06:00",
+   "end": "2027-03-10T10:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-03-10/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Beetlejuice | McAllen | March 17 & 18",
+   "start": "2027-03-17T19:30:00-05:00",
+   "end": "2027-03-17T22:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/beetlejuice-mcallen/2027-03-17/",
+   "source": "experience"
+  },
+  {
+   "title": "Beetlejuice | McAllen | March 17 & 18",
+   "start": "2027-03-18T19:30:00-05:00",
+   "end": "2027-03-18T22:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/beetlejuice-mcallen/2027-03-18/",
+   "source": "experience"
+  },
+  {
+   "title": "Julieta Venegas en McAllen 2027 – Norteña Tour",
+   "start": "2027-03-27T20:00:00-05:00",
+   "end": "2027-03-27T20:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/julieta-venegas-mcallen-2027/",
+   "source": "experience"
+  },
+  {
+   "title": "Bluey’s Big Play",
+   "start": "2027-03-30T18:00:00-05:00",
+   "end": "2027-03-30T19:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://www.exploremcallen.com/event/blueys-big-play/",
+   "source": "explore"
+  },
+  {
+   "title": "Bluey’s Big Play | March 30 & 31 | McAllen Performing Arts Center",
+   "start": "2027-03-30T18:00:00-05:00",
+   "end": "2027-03-30T18:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/blueys-big-play-mcallen-performing-arts-center/",
+   "source": "experience"
+  },
+  {
+   "title": "Bluey’s Big Play | March 30 & 31 | McAllen Performing Arts Center",
+   "start": "2027-03-31T18:00:00-05:00",
+   "end": "2027-03-31T18:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/blueys-big-play-march-30-31-mcallen-performing-arts-center-copy/",
+   "source": "experience"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-04-07T09:00:00-05:00",
+   "end": "2027-04-07T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-04-07/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Frankie Quiñones: Good Vibes Only – Live in McAllen",
+   "start": "2027-04-10T19:30:00-05:00",
+   "end": "2027-04-10T19:30:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/frankie-quinones-mcallen-2027/",
+   "source": "experience"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-04-14T09:00:00-05:00",
+   "end": "2027-04-14T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-04-14/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Legally Blonde -The Musical",
+   "start": "2027-04-18T19:00:00-05:00",
+   "end": "2027-04-18T20:00:00-05:00",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.exploremcallen.com/event/legally-blonde-the-musical/",
+   "source": "explore"
+  },
+  {
+   "title": "Legally Blonde -The Musical | McAllen Performing Arts Center",
+   "start": "2027-04-18T19:00:00-05:00",
+   "end": "2027-04-18T19:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/legally-blonde-the-musical-mcallen/",
+   "source": "experience"
+  },
+  {
+   "title": "Daniel Habif  ASCENDER: El Paso Final World Tour | en McAllen 2027",
+   "start": "2027-04-29T20:00:00-05:00",
+   "end": "2027-04-29T20:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/daniel-habif-mcallen-ascender-2027/",
+   "source": "experience"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-05-05T09:00:00-05:00",
+   "end": "2027-05-05T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-05-05/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-05-12T09:00:00-05:00",
+   "end": "2027-05-12T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-05-12/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Flans en McAllen 2027 | Sin Control Gira 2027",
+   "start": "2027-05-30T20:00:00-05:00",
+   "end": "2027-05-30T20:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/flans-sin-control-gira-2027-mcallen/",
+   "source": "experience"
+  },
+  {
+   "title": "Enjambre en McAllen 2027",
+   "start": "2027-05-31T20:00:00-05:00",
+   "end": "2027-05-31T20:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/enjambre-en-mcallen-2027-concierto-en-vivo/",
+   "source": "experience"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-06-02T09:00:00-05:00",
+   "end": "2027-06-02T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-06-02/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-06-09T09:00:00-05:00",
+   "end": "2027-06-09T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-06-09/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-07-07T09:00:00-05:00",
+   "end": "2027-07-07T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-07-07/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-07-14T09:00:00-05:00",
+   "end": "2027-07-14T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-07-14/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-08-04T09:00:00-05:00",
+   "end": "2027-08-04T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-08-04/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-08-11T09:00:00-05:00",
+   "end": "2027-08-11T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-08-11/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-09-01T09:00:00-05:00",
+   "end": "2027-09-01T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-09-01/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-09-08T09:00:00-05:00",
+   "end": "2027-09-08T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-09-08/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-10-06T09:00:00-05:00",
+   "end": "2027-10-06T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-10-06/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-10-13T09:00:00-05:00",
+   "end": "2027-10-13T10:00:00-05:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-10-13/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-11-03T09:00:00-05:00",
+   "end": "2027-11-03T11:00:00-05:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-11-03/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-11-10T09:00:00-06:00",
+   "end": "2027-11-10T10:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-11-10/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2027-12-01T09:00:00-06:00",
+   "end": "2027-12-01T11:00:00-06:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2027-12-01/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "1 Million Cups",
+   "start": "2027-12-08T09:00:00-06:00",
+   "end": "2027-12-08T10:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Creative Incubator, McAllen",
+   "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-12-08/",
+   "source": "mcchamber"
   }
  ]
 }
