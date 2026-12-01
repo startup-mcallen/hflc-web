@@ -17,9 +17,9 @@ window.SITE = {
   video: "",
 
   social: [
-    { name: "Facebook",  url: "" },
-    { name: "Instagram", url: "" },
-    { name: "LinkedIn",  url: "" },
+    { name: "Facebook",  url: "https://www.facebook.com/share/19jRRaz4V2/" },
+    { name: "Instagram", url: "https://www.instagram.com/hidalgocountyflc/" },
+    { name: "LinkedIn",  url: "https://www.linkedin.com/company/hidalgo-county-future-leaders-council/" },
     { name: "YouTube",   url: "" },
     { name: "TikTok",    url: "" }
   ],
