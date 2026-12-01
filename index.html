@@ -47,30 +47,21 @@ p{margin:0 0 1em}
 /* header */
 .top{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.88);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
 .top.scrolled{border-bottom-color:var(--line)}
-.top .wrap{display:flex;align-items:center;gap:20px;height:74px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
-.brand img{width:44px;height:44px}
+.top .wrap{max-width:1320px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:28px;height:72px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;justify-self:start}
+.brand img{width:44px;height:44px;flex:none}
 .brand .t1{display:block;font:700 10.5px/1.2 var(--sans);letter-spacing:.08em;color:var(--bronze)}
-.brand .t2{display:block;font:700 19px/1.15 var(--serif);color:var(--navy)}
-nav.main{display:flex;gap:2px;margin:0 auto}
-nav.main a{padding:8px 11px;border-radius:8px;font:500 14.5px var(--sans);color:var(--muted);text-decoration:none;white-space:nowrap}
+.brand .t2{display:block;font:700 19px/1.15 var(--serif);color:var(--navy);white-space:nowrap}
+nav.main{display:flex;gap:2px;justify-self:center}
+nav.main a{padding:8px 10px;border-radius:8px;font:500 14.5px var(--sans);color:var(--muted);text-decoration:none;white-space:nowrap;transition:color .15s,background .15s}
 nav.main a:hover{color:var(--navy);background:rgba(18,48,90,.05)}
 nav.main a[aria-current=page]{color:var(--navy);font-weight:700}
-.right{display:flex;align-items:center;gap:10px;flex:none;margin-left:auto}
-nav.main+.right{margin-left:0}
+.right{justify-self:end;display:flex;align-items:center}
 .langsw{position:relative;display:inline-flex;align-items:center;flex:none;height:36px;padding:3px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font:inherit}
 .langsw .lbl{position:relative;z-index:1;width:34px;text-align:center;font-size:12.5px;font-weight:500;color:var(--royal);opacity:.55}
 .langsw .thumb{position:absolute;top:3px;bottom:3px;left:3px;width:34px;border-radius:999px;background:#e3e9f5;transition:transform .25s}
 html[lang=es] .langsw .thumb{transform:translateX(34px)}
 html[lang=en] .langsw .l-en,html[lang=es] .langsw .l-es{font-weight:800;opacity:1}
-.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);cursor:pointer;align-items:center;justify-content:center}
-.burger svg{width:22px;height:22px}
-.drawer{position:fixed;inset:74px 0 0 0;background:rgba(20,28,45,.25);z-index:60;display:none}
-.drawer.open{display:block}
-.drawer nav{background:var(--bg);padding:8px max(4vw,18px) 26px;border-bottom:1px solid var(--line)}
-.drawer nav a{display:block;padding:15px 2px;border-bottom:1px solid var(--line);font:600 17px var(--sans);color:var(--navy);text-decoration:none}
-.drawer nav a[aria-current=page]{color:var(--royal)}
-.drawer nav a.btn{display:flex;margin-top:18px;width:100%;border-bottom:0;color:#fff}
 
 /* pages */
 .page{display:none}.page.on{display:block;animation:fade .35s ease}
@@ -216,10 +207,16 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer .base{border-top:1px solid var(--line);padding:16px 0 22px;font-size:12.5px}
 footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
 
-@media (max-width:1180px){
-  nav.main{display:none}
-  .burger{display:inline-flex}
-  .right .connect{display:none}
+@media (max-width:1240px){
+  .top .wrap{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand right" "nav nav";height:auto;gap:4px 12px;padding-top:12px}
+  .brand{grid-area:brand}.right{grid-area:right}
+  nav.main{grid-area:nav;justify-self:stretch;overflow-x:auto;scrollbar-width:none;padding:6px 0 8px;margin:0 calc(-1 * max(4vw,18px));padding-left:max(4vw,10px);padding-right:max(4vw,10px)}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 28px),transparent)}
+  nav.main a:first-child{margin-left:auto}nav.main a:last-child{margin-right:auto}
+  nav.main a{flex:none;font-size:14.5px;padding:8px 11px}
+  nav.main a[aria-current=page]{background:#fff;box-shadow:0 0 0 1px var(--line)}
+  html{scroll-padding-top:130px}
 }
 @media (max-width:900px){
   .grid3,.split{grid-template-columns:minmax(0,1fr)}
@@ -227,8 +224,6 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
   footer .fcol1{grid-column:1/-1}
 }
 @media (max-width:640px){
-  .top .wrap{height:68px;gap:10px}
-  .drawer{inset:68px 0 0 0}
   .brand img{width:40px;height:40px}
   .brand .t1{font-size:9.5px}
   .brand .t2{font-size:17px}
@@ -267,12 +262,9 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
     <nav class="main" aria-label="Main" id="nav"></nav>
     <div class="right">
       <button id="lang" class="langsw" type="button" role="switch" aria-checked="false" aria-label="English / Español"><span class="thumb" aria-hidden="true"></span><span class="lbl l-en">EN</span><span class="lbl l-es">ES</span></button>
-      <a class="btn dark sm connect" href="#" data-flc target="_blank" rel="noopener">FLC Connect</a>
-      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
-<div class="drawer" id="drawer"><nav aria-label="Main (mobile)" id="drawerNav"></nav></div>
 
 <main>
 <!-- HOME -->
@@ -475,7 +467,7 @@ const T = {
   ourInitiatives:"Nuestras iniciativas",
   connectP:"Nuestra plataforma gratuita que conecta a estudiantes del Valle con empleos y prácticas locales, según su currículum.",
   visitConnect:"Ir a FLC Connect",
-  nav_home:"Inicio", nav_about:"Quiénes somos", nav_council:"Nuestro Consejo", nav_calendar:"Calendario", nav_initiatives:"Iniciativas", nav_transparency:"Transparencia", nav_contact:"Contacto",
+  nav_home:"Inicio", nav_about:"Nosotros", nav_council:"El Consejo", nav_calendar:"Calendario", nav_initiatives:"Iniciativas", nav_transparency:"Transparencia", nav_contact:"Contacto",
   aboutTitle:"Sobre el Consejo", aboutLead:"El Hidalgo County Future Leaders Council invierte en los jóvenes que dirigirán el Valle del Río Grande en el futuro.",
   missionT:"Nuestra misión", visionT:"Nuestra visión",
   councilTitle:"Conoce al Consejo", councilLead:"Los miembros que dirigen el Hidalgo County Future Leaders Council.",
@@ -550,22 +542,22 @@ function current(){ const h = location.hash.slice(1); return PAGES.includes(h) ?
 function renderNav(){
   const links = PAGES.map(p => `<a href="#${p}" data-p="${p}">${esc(t("nav_"+p))}</a>`).join("");
   $("#nav").innerHTML = links;
-  $("#drawerNav").innerHTML = links + `<a class="btn dark" href="${esc(S.flcConnect)}" target="_blank" rel="noopener">FLC Connect</a>`;
   $("#footNav").innerHTML = PAGES.map(p => `<li><a href="#${p}">${esc(t("nav_"+p))}</a></li>`).join("") + `<li><a href="${esc(S.flcConnect)}" target="_blank" rel="noopener">FLC Connect</a></li>`;
   markNav();
 }
-function markNav(){ const p = current(); document.querySelectorAll("[data-p]").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
-function closeDrawer(){ $("#drawer").classList.remove("open"); $("#burger").setAttribute("aria-expanded","false"); }
+function markNav(){
+  const p = current();
+  document.querySelectorAll("[data-p]").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  const nav = $("#nav"), a = nav.querySelector("[aria-current]");
+  if (a && nav.scrollWidth > nav.clientWidth) nav.scrollTo({left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: "smooth"});
+}
 function route(scroll){
   const p = current();
   PAGES.forEach(x => $("#p-"+x).classList.toggle("on", x === p));
-  markNav(); closeDrawer();
+  markNav();
   document.title = (p === "home" ? "" : t("nav_"+p) + " · ") + "Hidalgo County Future Leaders Council";
   if (scroll) window.scrollTo({top:0});
 }
-$("#burger").addEventListener("click", () => { const o = $("#drawer").classList.toggle("open"); $("#burger").setAttribute("aria-expanded", o); });
-$("#drawer").addEventListener("click", e => { if (e.target.id === "drawer" || e.target.closest("a")) closeDrawer(); });
-addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
 addEventListener("scroll", () => $("#top").classList.toggle("scrolled", scrollY > 8), {passive:true});
 let jumpTo = "";
 document.addEventListener("click", e => { const j = e.target.closest("[data-jump]"); if (j) { jumpTo = j.dataset.jump; if (current() === "initiatives") { e.preventDefault(); doJump(); } } });
