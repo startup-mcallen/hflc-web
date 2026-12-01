@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidalgo County Future Leaders Council</title>
+<meta name="description" content="The Hidalgo County Future Leaders Council invests in the next generation of community leaders in the Rio Grande Valley. Learn · Serve · Lead.">
+<link rel="icon" type="image/png" href="assets/seal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tinos:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, minimal, institutional: lots of air, one clear action per screen
+   IDEA   a quiet civic front page: off-white ground, navy ink, the seal and a gold dot as the only ornaments
+   PICTURE a framed panel under the headline (intro video / Valley events / initiatives) switched by tabs
+   COLOUR off-white #F7F7F5, navy #12305A ink, royal #002474 for the main button, gold #C69E55 as accent
+   TYPE   Montserrat everywhere; Times New Roman only for the "Future Leaders Council" name */
+:root{
+  --bg:#F7F7F5;--card:#fff;--ink:#1c2536;--muted:#5d6676;--line:#e6e6e1;
+  --navy:#12305A;--royal:#002474;--gold:#C69E55;--bronze:#664E21;
+  --sans:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Times New Roman",Tinos,Times,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--royal)}
+h1,h2,h3{font-family:var(--sans);color:var(--navy);margin:0 0 .45em;text-wrap:balance}
+h1{font-size:clamp(38px,6.2vw,68px);font-weight:800;line-height:1.04;letter-spacing:-.035em}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.03em}
+h3{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.sub{font-size:clamp(16px,1.6vw,19px);color:var(--muted);max-width:60ch}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font:600 13px var(--sans);color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.04);margin-bottom:22px}
+.pill .d{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:10px;font:600 15px var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.btn.primary{background:var(--royal);color:#fff;box-shadow:0 6px 16px rgba(0,36,116,.22)}.btn.primary:hover{background:#0a2f8f}
+.btn.dark{background:var(--navy);color:#fff}.btn.dark:hover{background:#0c2443}
+.btn.light{background:#fff;color:var(--navy);border-color:var(--line)}.btn.light:hover{border-color:#c9ccd3}
+.btn.sm{min-height:40px;padding:0 16px;font-size:14px;border-radius:9px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.88);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:74px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.brand img{width:44px;height:44px}
+.brand .t1{display:block;font:700 10.5px/1.2 var(--sans);letter-spacing:.08em;color:var(--bronze)}
+.brand .t2{display:block;font:700 19px/1.15 var(--serif);color:var(--navy)}
+nav.main{display:flex;gap:2px;margin:0 auto}
+nav.main a{padding:8px 11px;border-radius:8px;font:500 14.5px var(--sans);color:var(--muted);text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:var(--navy);background:rgba(18,48,90,.05)}
+nav.main a[aria-current=page]{color:var(--navy);font-weight:700}
+.right{display:flex;align-items:center;gap:10px;flex:none;margin-left:auto}
+nav.main+.right{margin-left:0}
+.langsw{position:relative;display:inline-flex;align-items:center;flex:none;height:36px;padding:3px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font:inherit}
+.langsw .lbl{position:relative;z-index:1;width:34px;text-align:center;font-size:12.5px;font-weight:500;color:var(--royal);opacity:.55}
+.langsw .thumb{position:absolute;top:3px;bottom:3px;left:3px;width:34px;border-radius:999px;background:#e3e9f5;transition:transform .25s}
+html[lang=es] .langsw .thumb{transform:translateX(34px)}
+html[lang=en] .langsw .l-en,html[lang=es] .langsw .l-es{font-weight:800;opacity:1}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+.drawer{position:fixed;inset:74px 0 0 0;background:rgba(20,28,45,.25);z-index:60;display:none}
+.drawer.open{display:block}
+.drawer nav{background:var(--bg);padding:8px max(4vw,18px) 26px;border-bottom:1px solid var(--line)}
+.drawer nav a{display:block;padding:15px 2px;border-bottom:1px solid var(--line);font:600 17px var(--sans);color:var(--navy);text-decoration:none}
+.drawer nav a[aria-current=page]{color:var(--royal)}
+.drawer nav a.btn{display:flex;margin-top:18px;width:100%;border-bottom:0;color:#fff}
+
+/* pages */
+.page{display:none}.page.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.page.on{animation:none}}
+
+/* hero */
+.hero{padding:clamp(48px,7vw,92px) 0 clamp(40px,6vw,72px);text-align:center}
+.hero h1{max-width:19ch;margin:0 auto .35em}
+.hero .sub{margin:0 auto}
+.showcase{margin-top:clamp(40px,6vw,64px)}
+.tabs{display:inline-flex;gap:4px;padding:5px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);margin-bottom:18px;max-width:100%}
+.tabs button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:0;border-radius:10px;background:transparent;font:600 14.5px var(--sans);color:var(--navy);cursor:pointer;white-space:nowrap}
+.tabs button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs button[aria-selected=true]{background:#eef2f9;color:var(--royal)}
+.frame{background:#0f1f38;border-radius:18px;padding:0 10px 10px;box-shadow:0 30px 70px rgba(18,48,90,.22);text-align:left}
+.frame .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:44px;padding:0 6px;color:#c8d1e1;font:600 13px var(--sans)}
+.frame .bar .fd{display:flex;gap:6px}.frame .bar .fd i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.18);display:block}
+.panel{background:#fff;border-radius:12px;overflow:hidden;position:relative}
+.panel.vid{aspect-ratio:16/9}
+.panel[hidden]{display:none}
+.video{position:absolute;inset:0;background:#0b1830}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:20px;background:radial-gradient(circle at 50% 42%,rgba(198,158,85,.18),transparent 58%)}
+.video .ph img{width:clamp(80px,16%,160px)}
+.video .ph span{font:600 14px var(--sans);color:#cfd8e8}
+.panel .inner{padding:clamp(18px,3vw,34px)}
+.panel .inner h3{font-size:22px}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.card p{color:var(--muted);margin:0;flex:1}
+.card .tag{font:700 15px var(--sans);color:var(--navy);display:flex;align-items:center;gap:8px}
+.card .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.card .go{margin-top:12px;font:600 14px var(--sans);color:var(--royal);text-decoration:none}
+.card .go:hover{text-decoration:underline}
+.soon{display:inline-block;font:600 12px var(--sans);color:var(--bronze);background:#f5efe3;border-radius:999px;padding:3px 10px;align-self:flex-start}
+.icon{width:40px;height:40px;border-radius:10px;background:#eef2f9;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.icon svg{width:21px;height:21px;stroke:var(--royal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.head{max-width:720px;margin:0 auto clamp(30px,4vw,48px);text-align:center}
+.head .sub{margin:0 auto}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+.split .card{padding:clamp(24px,3vw,36px)}
+.split h2{font-size:clamp(24px,2.6vw,30px)}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(26px,4vw,44px)}
+.cta h2{margin:0 0 6px;font-size:clamp(24px,3vw,34px)}.cta p{color:var(--muted);margin:0;max-width:58ch}
+
+/* page head */
+.phead{padding:clamp(48px,7vw,84px) 0 clamp(18px,3vw,30px);text-align:center}
+.phead h1{font-size:clamp(34px,5vw,56px);max-width:18ch;margin:0 auto .3em}
+.phead .sub{margin:0 auto}
+.band.after{padding-top:clamp(30px,4vw,48px)}
+.band.tight{padding-top:0}
+
+/* council */
+.group-t{font:700 15px var(--sans);color:var(--muted);margin:0 0 18px;display:flex;align-items:center;gap:14px;letter-spacing:0}
+.group-t::after{content:"";flex:1;height:1px;background:var(--line)}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px 20px;margin-bottom:52px}
+.person .ph{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#eceee9;margin-bottom:12px;display:flex;align-items:center;justify-content:center}
+.person .ph img{width:100%;height:100%;object-fit:cover}
+.person .ph svg{width:44%;fill:#c9cdc6}
+.person .nm{font:700 17px/1.3 var(--sans);color:var(--navy)}
+.person .nm.tbc{color:#9aa1ad;font-weight:500;font-style:italic}
+.person .rl{font:500 14px var(--sans);color:var(--muted);margin-top:2px}
+
+/* calendar */
+.calbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:18px}
+.seg{display:inline-flex;padding:4px;gap:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.seg button{min-height:38px;padding:0 16px;border:0;border-radius:9px;background:transparent;font:600 14px var(--sans);color:var(--navy);cursor:pointer}
+.seg button[aria-pressed=true]{background:#eef2f9;color:var(--royal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 13px var(--sans);color:var(--navy);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+.calcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,2.4vw,26px)}
+.monthhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.monthhead h3{margin:0;font-size:22px}
+.navbtn{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--navy);font-size:20px}
+.navbtn:hover{border-color:#c9ccd3}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.grid .dow{font:600 12px var(--sans);color:var(--muted);text-align:center;padding:6px 2px}
+.day{background:#fafaf8;border-radius:10px;min-height:104px;padding:6px;border:1px solid transparent;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:4px;color:var(--ink)}
+.day:hover{border-color:var(--line)}
+.day.out{background:transparent;color:#b3b8c1}
+.day .num{font:600 13px var(--sans);width:26px;height:26px;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.day.today .num{background:var(--navy);color:#fff}
+.day.sel{border-color:var(--gold);background:#fffaf1}
+.ev{font:500 11.5px/1.3 var(--sans);padding:3px 6px;border-radius:5px;background:#fff;color:var(--ink);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;border-left:3px solid var(--gold)}
+.more{font:600 11px var(--sans);color:var(--muted);padding-left:4px}
+.dots{display:none;gap:3px;flex-wrap:wrap}
+.daylist{margin-top:22px}
+.evrow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.evrow .when{font:700 14px/1.4 var(--sans);color:var(--navy);white-space:nowrap}
+.evrow .when small{display:block;font-weight:500;color:var(--muted)}
+.evrow .what{font:700 16px/1.35 var(--sans);color:var(--navy)}
+.evrow .meta{font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;align-items:center}
+.evrow .meta a{font-weight:600}
+.empty{color:var(--muted);padding:16px 0;border-top:1px solid var(--line);margin:0}
+.monthlabel{font:700 15px var(--sans);color:var(--muted);margin:22px 0 2px}
+.monthlabel:first-child{margin-top:0}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
+.morecal{margin-top:34px}
+.morecal h3{font-size:17px}
+
+/* lists */
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.topic{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;padding:12px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;color:var(--navy);font-weight:600}
+a.topic:hover{border-color:#c9ccd3}
+.topic small{font-weight:600;color:var(--bronze);font-size:12px;white-space:nowrap}
+.linkrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.muted-btn{opacity:.6;cursor:default}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font:600 13px var(--sans);color:var(--muted);background:#fafaf8}
+td .date{white-space:nowrap;font-weight:600;color:var(--navy)}
+.statement{padding:4px 0 4px 20px;border-left:2px solid var(--gold);margin-bottom:26px}
+.statement p{color:var(--muted);margin:0}
+
+/* contact */
+.contact-list{list-style:none;padding:0;margin:0}
+.contact-list li{padding:16px 0;border-bottom:1px solid var(--line)}
+.contact-list .k{font:600 13px var(--sans);color:var(--muted)}
+.contact-list .v{font:600 17px var(--sans);color:var(--navy);word-break:break-word}
+form.msg{display:grid;gap:14px}
+form.msg label{font:600 14px var(--sans);color:var(--navy);display:grid;gap:6px}
+form.msg input,form.msg textarea,form.msg select{font:16px var(--sans);padding:12px 14px;border:1px solid #d6d8dc;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+form.msg textarea{min-height:130px;resize:vertical}
+.formnote{font-size:13px;color:var(--muted);margin:0}
+.ok{display:none;padding:12px 14px;border-radius:10px;background:#eef6ef;color:#24502e;font-size:14px;margin:0}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px;padding-top:48px;padding-bottom:36px}
+footer .fb{display:flex;gap:12px;align-items:center}
+footer .fb img{width:52px;height:52px}
+footer h4{font:700 13px var(--sans);color:var(--navy);margin:0 0 12px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--navy)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer .base{border-top:1px solid var(--line);padding:16px 0 22px;font-size:12.5px}
+footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
+
+@media (max-width:1180px){
+  nav.main{display:none}
+  .burger{display:inline-flex}
+  .right .connect{display:none}
+}
+@media (max-width:900px){
+  .grid3,.split{grid-template-columns:minmax(0,1fr)}
+  footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  footer .fcol1{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .top .wrap{height:68px;gap:10px}
+  .drawer{inset:68px 0 0 0}
+  .brand img{width:40px;height:40px}
+  .brand .t1{font-size:9.5px}
+  .brand .t2{font-size:17px}
+  h1{font-size:clamp(32px,9vw,40px)}
+  .tabs{display:flex;width:100%}
+  .tabs button{flex:1;justify-content:center;padding:0 6px;font-size:13px}
+  .tabs button svg{display:none}
+  .frame{padding:0 6px 6px;border-radius:14px}
+  .frame .bar{height:36px}
+  .day{min-height:54px;padding:3px;align-items:center}
+  .day .ev,.day .more{display:none}
+  .dots{display:flex;justify-content:center}
+  .grid{gap:3px}
+  .evrow{grid-template-columns:minmax(0,1fr);gap:4px}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+  footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .calbar{flex-direction:column;align-items:stretch}
+  .seg{align-self:flex-start}
+  .monthhead h3{font-size:18px;text-align:center}
+  thead{display:none}
+  table,tbody{display:block;border:0;background:transparent}
+  tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:2px 0}
+}
+@media (max-width:370px){.brand .t1{display:none}.brand .t2{font-size:16px}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="HCFLC home">
+      <img src="assets/seal.png" alt="Hidalgo County Future Leaders Council seal" width="44" height="44">
+      <span><span class="t1">HIDALGO COUNTY</span><span class="t2">Future Leaders Council</span></span>
+    </a>
+    <nav class="main" aria-label="Main" id="nav"></nav>
+    <div class="right">
+      <button id="lang" class="langsw" type="button" role="switch" aria-checked="false" aria-label="English / Español"><span class="thumb" aria-hidden="true"></span><span class="lbl l-en">EN</span><span class="lbl l-es">ES</span></button>
+      <a class="btn dark sm connect" href="#" data-flc target="_blank" rel="noopener">FLC Connect</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer"><nav aria-label="Main (mobile)" id="drawerNav"></nav></div>
+
+<main>
+<!-- HOME -->
+<section class="page" id="p-home">
+  <div class="hero">
+    <div class="wrap">
+      <span class="pill"><span class="d"></span>Learn · Serve · Lead</span>
+      <h1 data-t="heroTitle">Investing in Hidalgo County's next generation of leaders</h1>
+      <p class="sub" data-t="heroLead">A county-led civic leadership initiative connecting young adults to local government, public service and opportunity across the Rio Grande Valley.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact" data-t="getInvolved">Get involved</a>
+        <a class="btn light" href="#council" data-t="meetCouncil">Meet the Council</a>
+      </div>
+      <div class="showcase">
+        <div class="tabs" role="tablist" aria-label="Preview">
+          <button type="button" role="tab" id="t-vid" aria-selected="true" aria-controls="pv-vid"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span data-t="tabVideo">Introduction</span></button>
+          <button type="button" role="tab" id="t-ev" aria-selected="false" aria-controls="pv-ev"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-t="tabEvents">Valley events</span></button>
+          <button type="button" role="tab" id="t-in" aria-selected="false" aria-controls="pv-in"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span data-t="tabInit">Initiatives</span></button>
+        </div>
+        <div class="frame">
+          <div class="bar"><span id="frameLabel">HCFLC</span><span class="fd"><i></i><i></i><i></i></span></div>
+          <div class="panel vid" id="pv-vid" role="tabpanel" aria-labelledby="t-vid"><div class="video" id="video"></div></div>
+          <div class="panel" id="pv-ev" role="tabpanel" aria-labelledby="t-ev" hidden><div class="inner"><h3 data-t="upcoming">Upcoming events in the Valley</h3><div id="frameEvents"></div><a class="btn light sm" href="#calendar" style="margin-top:16px" data-t="fullCal">See the full calendar</a></div></div>
+          <div class="panel" id="pv-in" role="tabpanel" aria-labelledby="t-in" hidden><div class="inner"><div class="cards" id="frameInit"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" style="padding-top:clamp(32px,5vw,64px)">
+    <div class="wrap">
+      <div class="head"><h2 data-t="ourPurpose">Our purpose</h2><p class="sub" data-t="purposeSub">Three commitments guide everything the Council does.</p></div>
+      <div class="grid3">
+        <div class="card"><span class="tag">Learn</span><p data-t="learnP">Young adults learn how local government works, directly from the people and offices that serve Hidalgo County.</p></div>
+        <div class="card"><span class="tag">Serve</span><p data-t="serveP">Members put that knowledge to work through service projects and civic engagement in their own communities.</p></div>
+        <div class="card"><span class="tag">Lead</span><p data-t="leadP">The Council prepares members to become the next leaders of the Valley's boards, businesses and public offices.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band tight">
+    <div class="wrap split">
+      <div class="card"><h2 data-t="upcoming">Upcoming events in the Valley</h2><div id="homeEvents"></div><a class="btn light sm" href="#calendar" style="margin-top:16px;align-self:flex-start" data-t="fullCal">See the full calendar</a></div>
+      <div class="card"><h2 data-t="whoWeAre">Who we are</h2><p data-t="mission" style="flex:0">A hybrid, county-led civic leadership initiative created to invest in the next generation of community leaders — connecting young adults to local government, civic engagement, and regional opportunity, and working to retain, attract, develop, and empower young talent across the Rio Grande Valley.</p><a class="btn dark sm" href="#about" style="margin-top:18px;align-self:flex-start" data-t="learnMore">Learn about the Council</a></div>
+    </div>
+  </div>
+
+  <div class="band" style="padding-bottom:clamp(30px,4vw,48px)">
+    <div class="wrap">
+      <div class="head"><h2 data-t="ourInitiatives">Our initiatives</h2></div>
+      <div class="cards" id="homeInit"></div>
+    </div>
+  </div>
+
+  <div class="band tight">
+    <div class="wrap">
+      <div class="cta"><div><h2>FLC Connect</h2><p data-t="connectP">Our free platform that connects Rio Grande Valley students with local jobs and internships, matched to their resume.</p></div><a class="btn primary" href="#" data-flc target="_blank" rel="noopener" data-t="visitConnect">Visit FLC Connect</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_about">About</span></span><h1 data-t="aboutTitle">About the Council</h1><p class="sub" data-t="aboutLead">The Hidalgo County Future Leaders Council invests in the young people who will lead the Rio Grande Valley tomorrow.</p></div></div>
+  <div class="band after">
+    <div class="wrap split">
+      <div class="card">
+        <div class="statement"><h3 data-t="missionT">Our mission</h3><p data-t="mission">A hybrid, county-led civic leadership initiative created to invest in the next generation of community leaders — connecting young adults to local government, civic engagement, and regional opportunity, and working to retain, attract, develop, and empower young talent across the Rio Grande Valley.</p></div>
+        <div class="statement" style="margin-bottom:0"><h3 data-t="visionT">Our vision</h3><p data-t="vision">To help transform Hidalgo County into a premier destination for young people — cultivating professional opportunities, developing local talent, and enhancing quality of life — so the region keeps its next generation and attracts young professionals from across Texas.</p></div>
+      </div>
+      <div class="card">
+        <h3>Learn · Serve · Lead</h3>
+        <p style="flex:0" data-t="learnP">Young adults learn how local government works, directly from the people and offices that serve Hidalgo County.</p>
+        <p style="flex:0" data-t="serveP">Members put that knowledge to work through service projects and civic engagement in their own communities.</p>
+        <p style="flex:0" data-t="leadP">The Council prepares members to become the next leaders of the Valley's boards, businesses and public offices.</p>
+        <div class="linkrow" style="margin-top:14px"><a class="btn dark sm" href="#council" data-t="meetCouncil">Meet the Council</a><a class="btn light sm" href="#transparency" data-t="nav_transparency">Transparency</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COUNCIL -->
+<section class="page" id="p-council">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_council">Our Council</span></span><h1 data-t="councilTitle">Meet the Council</h1><p class="sub" data-t="councilLead">The members who lead the Hidalgo County Future Leaders Council.</p></div></div>
+  <div class="band after"><div class="wrap" id="people"></div></div>
+</section>
+
+<!-- CALENDAR -->
+<section class="page" id="p-calendar">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_calendar">Calendar</span></span><h1 data-t="calTitle">Valley calendar of events</h1><p class="sub" data-t="calLead">Events across the Rio Grande Valley from Explore McAllen, the McAllen Chamber of Commerce, Workforce Solutions and more, updated automatically, together with the Council's own meetings.</p></div></div>
+  <div class="band after">
+    <div class="wrap">
+      <div class="calbar">
+        <div class="seg" role="group" aria-label="View"><button type="button" id="vMonth" aria-pressed="true" data-t="month">Month</button><button type="button" id="vList" aria-pressed="false" data-t="list">List</button></div>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="calcard" id="calView"></div>
+      <p class="note" id="calNote"></p>
+      <div class="morecal"><h3 data-t="moreCal">More calendars in the Valley</h3><div class="linkrow" id="moreCal"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- INITIATIVES -->
+<section class="page" id="p-initiatives">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_initiatives">Initiatives</span></span><h1 data-t="initTitle">Our initiatives</h1><p class="sub" data-t="initLead">Programs and resources the Council has created for young people in Hidalgo County.</p></div></div>
+  <div class="band after"><div class="wrap"><div class="cards" id="initCards"></div></div></div>
+  <div class="band tight" id="guide">
+    <div class="wrap">
+      <div class="head"><h2 data-t="guideT">Youth Resource Guide</h2><p class="sub" data-t="guideP">Local resources for young people, organized by topic. Each guide opens as a PDF.</p></div>
+      <div class="topics" id="topics"></div>
+    </div>
+  </div>
+  <div class="band" id="podcast">
+    <div class="wrap">
+      <div class="cta"><div><h2 data-t="podT">The HCFLC Podcast</h2><p data-t="podP">Conversations with the people shaping the Rio Grande Valley. Episodes will be available on these platforms.</p></div><div class="linkrow" id="podLinks"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPARENCY -->
+<section class="page" id="p-transparency">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_transparency">Transparency</span></span><h1 data-t="transTitle">Transparency</h1><p class="sub" data-t="transLead">Meeting minutes and reports are published here so anyone can see the Council's work.</p></div></div>
+  <div class="band after">
+    <div class="wrap">
+      <h2 style="font-size:26px" data-t="minutesT">Meeting minutes</h2>
+      <div id="minutes"></div>
+      <h2 style="font-size:26px;margin-top:48px" data-t="reportsT">Reports</h2>
+      <div id="reports"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_contact">Contact</span></span><h1 data-t="contactTitle">Contact the Council</h1><p class="sub" data-t="contactLead">Questions, partnerships, sponsorships or joining the Council — we would like to hear from you.</p></div></div>
+  <div class="band after">
+    <div class="wrap split">
+      <div class="card">
+        <ul class="contact-list" id="contactList"></ul>
+        <h3 style="margin-top:20px" data-t="followUs">Follow us</h3>
+        <div class="linkrow" id="socialLinks"></div>
+      </div>
+      <div class="card">
+        <form class="msg" id="msgForm">
+          <h3 style="margin:0" data-t="sendMsg">Send us a message</h3>
+          <label><span data-t="fName">Your name</span><input name="name" required autocomplete="name"></label>
+          <label><span data-t="fEmail">Your email</span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span data-t="fAbout">I'm writing about</span>
+            <select name="topic"><option data-t="o1">Joining the Council</option><option data-t="o2">Sponsoring or partnering</option><option data-t="o3">An event</option><option data-t="o4">Something else</option></select></label>
+          <label><span data-t="fMsg">Message</span><textarea name="message" required></textarea></label>
+          <button class="btn primary" type="submit" data-t="fSend">Write the email</button>
+          <p class="ok" id="formOk" role="status"></p>
+          <p class="formnote" data-t="fNote">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcol1">
+      <div class="fb"><img src="assets/seal.png" alt="" width="52" height="52"><div><div style="font:700 10.5px var(--sans);letter-spacing:.08em;color:var(--bronze)">HIDALGO COUNTY</div><div style="font:700 19px var(--serif);color:var(--navy)">Future Leaders Council</div><div style="font:500 13px var(--sans);margin-top:2px">Learn · Serve · Lead</div></div></div>
+    </div>
+    <div><h4 data-t="explore">Explore</h4><ul id="footNav"></ul></div>
+    <div><h4 data-t="nav_contact">Contact</h4><ul id="footContact"></ul></div>
+  </div>
+  <div class="base"><div class="wrap"><span>© <span id="yr"></span> Hidalgo County Future Leaders Council</span><span data-t="countyLed">A Hidalgo County initiative</span></div></div>
+</footer>
+
+<script src="site-data.js"></script>
+<script>
+{
+const S = window.SITE || {};
+const SRC = {
+  hcflc:      { name: "HCFLC",               color: "#C69E55" },
+  wfs:        { name: "Workforce Solutions", color: "#002474" },
+  explore:    { name: "Explore McAllen",     color: "#2f7d6d" },
+  experience: { name: "Experience McAllen",  color: "#8a4fa3" },
+  mcchamber:  { name: "McAllen Chamber",     color: "#c0612b" },
+  heywago:    { name: "Hey Wago",            color: "#d14a7a" }
+};
+const srcColor = s => (SRC[s] || {}).color || "#7a8394";
+const srcName = s => (SRC[s] || {}).name || s;
+const T = {
+ es: {
+  heroTitle:"Invirtiendo en la próxima generación de líderes del condado de Hidalgo",
+  heroLead:"Una iniciativa cívica de liderazgo dirigida por el condado que conecta a los jóvenes adultos con el gobierno local, el servicio público y las oportunidades en todo el Valle del Río Grande.",
+  getInvolved:"Participa", learnMore:"Conoce más del Consejo", meetCouncil:"Conoce al Consejo",
+  tabVideo:"Presentación", tabEvents:"Eventos del Valle", tabInit:"Iniciativas",
+  ourPurpose:"Nuestro propósito", purposeSub:"Tres compromisos guían todo lo que hace el Consejo.",
+  learnP:"Los jóvenes adultos aprenden cómo funciona el gobierno local, directamente de las personas y oficinas que sirven al condado de Hidalgo.",
+  serveP:"Los miembros ponen ese conocimiento en práctica con proyectos de servicio y participación cívica en sus propias comunidades.",
+  leadP:"El Consejo prepara a sus miembros para ser los próximos líderes de las juntas, empresas y oficinas públicas del Valle.",
+  upcoming:"Próximos eventos en el Valle", fullCal:"Ver el calendario completo", whoWeAre:"Quiénes somos",
+  mission:"Una iniciativa cívica de liderazgo híbrida, dirigida por el condado, creada para invertir en la próxima generación de líderes comunitarios — conectando a jóvenes adultos con el gobierno local, la participación cívica y las oportunidades de la región, y trabajando para retener, atraer, desarrollar y empoderar al talento joven en todo el Valle del Río Grande.",
+  vision:"Ayudar a transformar el condado de Hidalgo en un destino de primer nivel para los jóvenes — cultivando oportunidades profesionales, desarrollando el talento local y mejorando la calidad de vida — para que la región retenga a su próxima generación y atraiga a jóvenes profesionales de todo Texas.",
+  ourInitiatives:"Nuestras iniciativas",
+  connectP:"Nuestra plataforma gratuita que conecta a estudiantes del Valle con empleos y prácticas locales, según su currículum.",
+  visitConnect:"Ir a FLC Connect",
+  nav_home:"Inicio", nav_about:"Quiénes somos", nav_council:"Nuestro Consejo", nav_calendar:"Calendario", nav_initiatives:"Iniciativas", nav_transparency:"Transparencia", nav_contact:"Contacto",
+  aboutTitle:"Sobre el Consejo", aboutLead:"El Hidalgo County Future Leaders Council invierte en los jóvenes que dirigirán el Valle del Río Grande en el futuro.",
+  missionT:"Nuestra misión", visionT:"Nuestra visión",
+  councilTitle:"Conoce al Consejo", councilLead:"Los miembros que dirigen el Hidalgo County Future Leaders Council.",
+  officers:"Mesa directiva", members:"Miembros del Consejo", nameSoon:"Nombre por confirmar",
+  calTitle:"Calendario de eventos del Valle", calLead:"Eventos de todo el Valle del Río Grande de Explore McAllen, la Cámara de Comercio de McAllen, Workforce Solutions y más, actualizados automáticamente, junto con las juntas del Consejo.",
+  month:"Mes", list:"Lista", all:"Todos", moreCal:"Más calendarios del Valle",
+  today:"Hoy", noEvents:"No hay eventos este día.", noUpcoming:"No hay próximos eventos.", allDay:"Todo el día", details:"Detalles",
+  sampleNote:"Las juntas del HCFLC que se muestran son de ejemplo hasta tener las fechas reales.",
+  updated:"Eventos del Valle actualizados", prev:"Mes anterior", next:"Mes siguiente",
+  initTitle:"Nuestras iniciativas", initLead:"Programas y recursos que el Consejo ha creado para los jóvenes del condado de Hidalgo.",
+  guideT:"Guía de Recursos para Jóvenes", guideP:"Recursos locales para jóvenes, organizados por tema. Cada guía se abre como PDF.",
+  podT:"El Podcast del HCFLC", podP:"Conversaciones con las personas que están transformando el Valle del Río Grande. Los episodios estarán disponibles en estas plataformas.",
+  soon:"Próximamente", open:"Abrir", pdf:"PDF",
+  i_connect:"Empleos y prácticas locales para estudiantes del Valle, según su currículum.",
+  i_guide:"Recursos locales de educación, salud, empleo y más, organizados por tema.",
+  i_report:"Un resumen anual del trabajo, los eventos y los resultados del Consejo.",
+  i_pod:"Conversaciones con líderes del Valle, en YouTube, Spotify y Apple Podcasts.",
+  annualReport:"Reporte anual", podcast:"Podcast",
+  transTitle:"Transparencia", transLead:"Aquí publicamos las actas de las juntas y los reportes para que cualquiera pueda ver el trabajo del Consejo.",
+  minutesT:"Actas de las juntas", reportsT:"Reportes", date:"Fecha", meeting:"Junta", doc:"Documento",
+  noMinutes:"Las actas se publicarán aquí después de cada junta.",
+  contactTitle:"Contacta al Consejo", contactLead:"Preguntas, alianzas, patrocinios o cómo unirse al Consejo — nos encantaría saber de ti.",
+  email:"Correo", phone:"Teléfono", address:"Dirección", followUs:"Síguenos",
+  sendMsg:"Envíanos un mensaje", fName:"Tu nombre", fEmail:"Tu correo", fAbout:"Te escribo sobre", fMsg:"Mensaje", fSend:"Preparar el correo",
+  o1:"Unirme al Consejo", o2:"Patrocinar o colaborar", o3:"Un evento", o4:"Otra cosa",
+  fNote:"Esto abre tu aplicación de correo con el mensaje listo para enviar.",
+  fOk:"Abrimos tu correo con el mensaje listo. Si no se abrió, escríbenos a ",
+  explore:"Explorar", countyLed:"Una iniciativa del condado de Hidalgo", linkSoon:"Enlace próximamente",
+  videoSoon:"Video de presentación · próximamente", introLabel:"Presentación del HCFLC"
+ },
+ en: {
+  nav_home:"Home", nav_about:"About", nav_council:"Our Council", nav_calendar:"Calendar", nav_initiatives:"Initiatives", nav_transparency:"Transparency", nav_contact:"Contact",
+  officers:"Officers", members:"Council members", nameSoon:"Name to be confirmed",
+  all:"All", today:"Today", noEvents:"No events on this day.", noUpcoming:"No upcoming events.", allDay:"All day", details:"Details",
+  sampleNote:"The HCFLC meetings shown are samples until the real dates are set.",
+  updated:"Valley events updated", prev:"Previous month", next:"Next month",
+  soon:"Coming soon", open:"Open", pdf:"PDF",
+  i_connect:"Local jobs and internships for Valley students, matched to their resume.",
+  i_guide:"Local resources for education, health, jobs and more, organized by topic.",
+  i_report:"A yearly summary of the Council's work, events and results.",
+  i_pod:"Conversations with Valley leaders, on YouTube, Spotify and Apple Podcasts.",
+  annualReport:"Annual Report", podcast:"Podcast", guideT:"Youth Resource Guide",
+  date:"Date", meeting:"Meeting", doc:"Document", noMinutes:"Minutes will be posted here after each meeting.",
+  email:"Email", phone:"Phone", address:"Address",
+  fOk:"Your email app opened with the message ready. If it didn't open, write to us at ",
+  linkSoon:"Link coming soon", videoSoon:"Introduction video · coming soon", introLabel:"HCFLC introduction"
+ }
+};
+const PAGES = ["home","about","council","calendar","initiatives","transparency","contact"];
+let lang = "en";
+try { lang = localStorage.getItem("hcflc_lang") || ((navigator.language||"").slice(0,2) === "es" ? "es" : "en"); } catch(e) {}
+if (lang !== "es") lang = "en";
+
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const L = o => (o && typeof o === "object") ? (o[lang] || o.en || "") : (o || "");
+const DEF = {};
+document.querySelectorAll("[data-t]").forEach(el => { if (!(el.dataset.t in DEF)) DEF[el.dataset.t] = el.textContent; });
+const t = k => (T[lang] && T[lang][k]) || T.en[k] || DEF[k] || k;
+const safeUrl = u => /^(https?:|mailto:|tel:|assets\/|minutes\/|docs\/)/.test(u || "") ? u : "";
+
+const IC = {
+  connect:'<path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/><path d="M4 12h16"/>',
+  guide:'<path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 13h8M8 17h5"/>',
+  report:'<path d="M5 20V10M10 20V4M15 20v-7M20 20v-4"/>',
+  pod:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'
+};
+const icon = k => `<div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">${IC[k]}</svg></div>`;
+
+/* ---- navigation ---- */
+function current(){ const h = location.hash.slice(1); return PAGES.includes(h) ? h : "home"; }
+function renderNav(){
+  const links = PAGES.map(p => `<a href="#${p}" data-p="${p}">${esc(t("nav_"+p))}</a>`).join("");
+  $("#nav").innerHTML = links;
+  $("#drawerNav").innerHTML = links + `<a class="btn dark" href="${esc(S.flcConnect)}" target="_blank" rel="noopener">FLC Connect</a>`;
+  $("#footNav").innerHTML = PAGES.map(p => `<li><a href="#${p}">${esc(t("nav_"+p))}</a></li>`).join("") + `<li><a href="${esc(S.flcConnect)}" target="_blank" rel="noopener">FLC Connect</a></li>`;
+  markNav();
+}
+function markNav(){ const p = current(); document.querySelectorAll("[data-p]").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
+function closeDrawer(){ $("#drawer").classList.remove("open"); $("#burger").setAttribute("aria-expanded","false"); }
+function route(scroll){
+  const p = current();
+  PAGES.forEach(x => $("#p-"+x).classList.toggle("on", x === p));
+  markNav(); closeDrawer();
+  document.title = (p === "home" ? "" : t("nav_"+p) + " · ") + "Hidalgo County Future Leaders Council";
+  if (scroll) window.scrollTo({top:0});
+}
+$("#burger").addEventListener("click", () => { const o = $("#drawer").classList.toggle("open"); $("#burger").setAttribute("aria-expanded", o); });
+$("#drawer").addEventListener("click", e => { if (e.target.id === "drawer" || e.target.closest("a")) closeDrawer(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+addEventListener("scroll", () => $("#top").classList.toggle("scrolled", scrollY > 8), {passive:true});
+let jumpTo = "";
+document.addEventListener("click", e => { const j = e.target.closest("[data-jump]"); if (j) { jumpTo = j.dataset.jump; if (current() === "initiatives") { e.preventDefault(); doJump(); } } });
+function doJump(){ if (!jumpTo) return; const el = document.getElementById(jumpTo); jumpTo = ""; if (el) setTimeout(() => el.scrollIntoView({behavior:"smooth"}), 30); }
+addEventListener("hashchange", () => { route(!jumpTo); doJump(); });
+
+/* ---- hero tabs ---- */
+const TABS = [["t-vid","pv-vid"],["t-ev","pv-ev"],["t-in","pv-in"]];
+let tab = "t-vid";
+function showTab(id){
+  tab = id;
+  TABS.forEach(([b,p]) => { $("#"+b).setAttribute("aria-selected", b === id); $("#"+p).hidden = b !== id; });
+  $("#frameLabel").textContent = id === "t-vid" ? t("introLabel") : id === "t-ev" ? t("tabEvents") : t("tabInit");
+}
+const tabsEl = document.querySelector(".tabs");
+tabsEl.addEventListener("click", e => { const b = e.target.closest("[role=tab]"); if (b) showTab(b.id); });
+tabsEl.addEventListener("keydown", e => {
+  if (!["ArrowLeft","ArrowRight"].includes(e.key)) return;
+  const i = TABS.findIndex(x => x[0] === tab), n = TABS[(i + (e.key === "ArrowRight" ? 1 : TABS.length - 1)) % TABS.length][0];
+  showTab(n); $("#"+n).focus();
+});
+
+/* ---- static parts ---- */
+function renderStatic(){
+  document.documentElement.lang = lang;
+  $("#lang").setAttribute("aria-checked", lang === "es");
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t(el.dataset.t); });
+  document.querySelectorAll("[data-flc]").forEach(a => a.href = S.flcConnect || "#");
+  $("#yr").textContent = new Date().getFullYear();
+
+  const vid = (S.video || "").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+  $("#video").innerHTML = vid
+    ? `<iframe src="https://www.youtube-nocookie.com/embed/${vid[1]}" title="HCFLC" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`
+    : `<div class="ph"><img src="assets/seal.png" alt=""><span>${esc(t("videoSoon"))}</span></div>`;
+
+  const inits = [
+    {k:"connect", h:"FLC Connect", p:t("i_connect"), href:S.flcConnect, ext:true},
+    {k:"guide", h:t("guideT"), p:t("i_guide"), href:"#initiatives", jump:"guide"},
+    {k:"report", h:t("annualReport"), p:t("i_report"), href:safeUrl(S.annualReport), ext:true},
+    {k:"pod", h:t("podcast"), p:t("i_pod"), href:"#initiatives", jump:"podcast"}
+  ];
+  const card = i => `<div class="card">${icon(i.k)}<h3>${esc(i.h)}</h3><p>${esc(i.p)}</p>${i.href ? `<a class="go" href="${esc(i.href)}"${i.ext?' target="_blank" rel="noopener"':''}${i.jump?` data-jump="${i.jump}"`:''}>${esc(t("open"))} →</a>` : `<span class="soon">${esc(t("soon"))}</span>`}</div>`;
+  $("#homeInit").innerHTML = $("#initCards").innerHTML = $("#frameInit").innerHTML = inits.map(card).join("");
+
+  $("#topics").innerHTML = (S.resourceGuide||[]).map(g => { const u = safeUrl(g.pdf);
+    return u ? `<a class="topic" href="${esc(u)}" target="_blank" rel="noopener">${esc(L(g))}<small>${t("pdf")} ↗</small></a>`
+             : `<div class="topic">${esc(L(g))}<small>${esc(t("soon"))}</small></div>`; }).join("");
+  const linkBtns = arr => arr.map(x => { const u = safeUrl(x.url);
+    return u ? `<a class="btn light sm" href="${esc(u)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : `<span class="btn light sm muted-btn" title="${esc(t("linkSoon"))}">${esc(x.name)} · ${esc(t("soon"))}</span>`; }).join("");
+  $("#podLinks").innerHTML = linkBtns(S.podcast||[]);
+  $("#socialLinks").innerHTML = linkBtns(S.social||[]);
+  $("#moreCal").innerHTML = (S.moreCalendars||[]).filter(x => safeUrl(x.url)).map(x => `<a class="btn light sm" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>`).join("");
+
+  renderPeople(); renderMinutes(); renderContact(); renderNav(); showTab(tab);
+}
+
+function renderPeople(){
+  const sil = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.8-4.6 4.3-7 8.5-7s7.7 2.4 8.5 7z"/></svg>';
+  const one = m => { const ph = m.photo ? `<img src="assets/members/${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy">` : sil;
+    return `<div class="person"><div class="ph">${ph}</div><div class="nm${m.name?"":" tbc"}">${esc(m.name || t("nameSoon"))}</div><div class="rl">${esc(L(m.role))}</div></div>`; };
+  const ms = S.members || [], off = ms.filter(m => m.group === "officer"), mem = ms.filter(m => m.group !== "officer");
+  $("#people").innerHTML =
+    (off.length ? `<h2 class="group-t">${esc(t("officers"))}</h2><div class="people">${off.map(one).join("")}</div>` : "") +
+    (mem.length ? `<h2 class="group-t">${esc(t("members"))}</h2><div class="people">${mem.map(one).join("")}</div>` : "");
+}
+
+function renderMinutes(){
+  const ms = S.minutes || [];
+  const fmt = d => new Intl.DateTimeFormat(lang==="es"?"es-MX":"en-US",{dateStyle:"long",timeZone:"UTC"}).format(new Date(d+"T12:00:00Z"));
+  $("#minutes").innerHTML = ms.length
+    ? `<table><thead><tr><th>${t("date")}</th><th>${t("meeting")}</th><th>${t("doc")}</th></tr></thead><tbody>${ms.map(m => `<tr><td><span class="date">${esc(fmt(m.date))}</span></td><td>${esc(L(m.title))}</td><td>${safeUrl(m.pdf)?`<a href="${esc(m.pdf)}" target="_blank" rel="noopener">${t("pdf")} ↗</a>`:esc(t("soon"))}</td></tr>`).join("")}</tbody></table>`
+    : `<p class="empty">${esc(t("noMinutes"))}</p>`;
+  const ar = safeUrl(S.annualReport);
+  $("#reports").innerHTML = `<div class="topics">${ar ? `<a class="topic" href="${esc(ar)}" target="_blank" rel="noopener">${esc(t("annualReport"))}<small>${t("pdf")} ↗</small></a>` : `<div class="topic">${esc(t("annualReport"))}<small>${esc(t("soon"))}</small></div>`}</div>`;
+}
+
+function renderContact(){
+  const rows = [];
+  if (S.email) rows.push([t("email"), `<a href="mailto:${esc(S.email)}">${esc(S.email)}</a>`]);
+  if (S.phone) rows.push([t("phone"), `<a href="tel:${esc(S.phone.replace(/[^\d+]/g,""))}">${esc(S.phone)}</a>`]);
+  if (S.address) rows.push([t("address"), esc(S.address)]);
+  $("#contactList").innerHTML = rows.map(r => `<li><div class="k">${r[0]}</div><div class="v">${r[1]}</div></li>`).join("");
+  $("#footContact").innerHTML = rows.map(r => `<li>${r[1]}</li>`).join("") + (S.social||[]).filter(s => safeUrl(s.url)).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join("");
+}
+$("#msgForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const body = `${f.get("message")}\n\n— ${f.get("name")} (${f.get("email")})`;
+  location.href = `mailto:${S.email}?subject=${encodeURIComponent("HCFLC website: " + f.get("topic"))}&body=${encodeURIComponent(body)}`;
+  const ok = $("#formOk"); ok.textContent = t("fOk") + S.email; ok.style.display = "block";
+});
+
+/* ---- calendar ---- */
+const TZ = "America/Chicago";
+const cal = { events: [], view: "month", src: "all", y: 0, m: 0, sel: "", sample: false, updated: "" };
+const loc = () => lang === "es" ? "es-MX" : "en-US";
+const keyOf = d => new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
+function norm(e, source){
+  const allDay = !!e.allDay || /^\d{4}-\d{2}-\d{2}$/.test(e.start || "");
+  const d = allDay ? new Date(String(e.start).slice(0,10) + "T12:00:00Z") : new Date(e.start);
+  if (isNaN(d)) return null;
+  return { title: e.title, start: d, end: e.end ? new Date(e.end) : null, allDay, key: allDay ? String(e.start).slice(0,10) : keyOf(d),
+           location: e.location || "", url: safeUrl(e.url), source: e.source || source, sample: !!e.sample };
+}
+async function loadEvents(){
+  const get = u => fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : {events:[]}).catch(() => ({events:[]}));
+  const [own, partner] = await Promise.all([get("data/events.json"), get("data/partner-events.json")]);
+  cal.events = [...(own.events||[]).map(e => norm(e,"hcflc")), ...(partner.events||[]).map(e => norm(e, e.source || "wfs"))]
+    .filter(Boolean).sort((a,b) => a.start - b.start);
+  cal.sample = cal.events.some(e => e.sample);
+  cal.updated = partner.updated || "";
+  renderCal(); renderHomeEvents();
+}
+const todayKey = () => keyOf(new Date());
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+function initMonth(){ const k = todayKey(); cal.y = +k.slice(0,4); cal.m = +k.slice(5,7) - 1; cal.sel = k; }
+const filtered = () => cal.events.filter(e => cal.src === "all" || e.source === cal.src);
+const tf = () => new Intl.DateTimeFormat(loc(),{timeZone:TZ,hour:"numeric",minute:"2-digit"});
+const timeTxt = e => e.allDay ? t("allDay") : tf().format(e.start) + (e.end && e.end > e.start ? " – " + tf().format(e.end) : "");
+const dateTxt = (e, opts) => new Intl.DateTimeFormat(loc(), Object.assign({timeZone: e.allDay ? "UTC" : TZ}, opts)).format(e.start);
+function evRow(e, showDate){
+  return `<div class="evrow"><div class="when">${showDate ? esc(dateTxt(e,{weekday:"short",month:"short",day:"numeric"})) + `<small>${esc(timeTxt(e))}</small>` : esc(timeTxt(e))}</div>
+    <div><div class="what">${esc(L(e.title))}</div><div class="meta"><span><span class="dot" style="background:${srcColor(e.source)}"></span> ${esc(srcName(e.source))}</span>${e.location ? `<span>${esc(e.location)}</span>` : ""}${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t("details"))} ↗</a>` : ""}</div></div></div>`;
+}
+function renderChips(){
+  const present = ["hcflc", ...Object.keys(SRC).filter(s => s !== "hcflc" && cal.events.some(e => e.source === s))];
+  $("#chips").innerHTML = ["all", ...present].map(s => `<button type="button" class="chip" data-src="${esc(s)}" aria-pressed="${cal.src===s}">${s==="all"?"":`<span class="dot" style="background:${srcColor(s)}"></span>`}${esc(s==="all"?t("all"):srcName(s))}</button>`).join("");
+}
+function renderCal(){
+  renderChips();
+  $("#vMonth").setAttribute("aria-pressed", cal.view === "month"); $("#vList").setAttribute("aria-pressed", cal.view === "list");
+  const evs = filtered();
+  if (cal.view === "list") {
+    const tk = todayKey(), up = evs.filter(e => e.key >= tk);
+    let html = "", lastM = "";
+    up.forEach(e => { const mo = dateTxt(e,{month:"long",year:"numeric"}); if (mo !== lastM) { html += `<div class="monthlabel">${esc(cap(mo))}</div>`; lastM = mo; } html += evRow(e, true); });
+    $("#calView").innerHTML = html || `<p class="empty">${esc(t("noUpcoming"))}</p>`;
+  } else {
+    const first = new Date(Date.UTC(cal.y, cal.m, 1)), startDow = first.getUTCDay(), days = new Date(Date.UTC(cal.y, cal.m+1, 0)).getUTCDate();
+    const title = new Intl.DateTimeFormat(loc(),{month:"long",year:"numeric",timeZone:"UTC"}).format(first);
+    const dows = [...Array(7)].map((_,i) => new Intl.DateTimeFormat(loc(),{weekday:"short",timeZone:"UTC"}).format(new Date(Date.UTC(2026,10,1+i))));
+    const byKey = {}; evs.forEach(e => (byKey[e.key] = byKey[e.key] || []).push(e));
+    const tk = todayKey(); let cells = "";
+    const total = Math.ceil((startDow + days) / 7) * 7;
+    for (let i = 0; i < total; i++) {
+      const d = new Date(Date.UTC(cal.y, cal.m, 1 - startDow + i)), k = d.toISOString().slice(0,10), out = d.getUTCMonth() !== cal.m, list = byKey[k] || [];
+      cells += `<button type="button" class="day${out?" out":""}${k===tk?" today":""}${k===cal.sel?" sel":""}" data-k="${k}" aria-label="${esc(new Intl.DateTimeFormat(loc(),{dateStyle:"full",timeZone:"UTC"}).format(d))}${list.length?", "+list.length:""}">
+        <span class="num">${d.getUTCDate()}</span>${list.slice(0,2).map(e => `<span class="ev" style="border-left-color:${srcColor(e.source)}">${esc(L(e.title))}</span>`).join("")}${list.length>2?`<span class="more">+${list.length-2}</span>`:""}
+        <span class="dots">${list.slice(0,4).map(e => `<span class="dot" style="background:${srcColor(e.source)}"></span>`).join("")}</span></button>`;
+    }
+    const sel = byKey[cal.sel] || [];
+    const selTitle = new Intl.DateTimeFormat(loc(),{weekday:"long",month:"long",day:"numeric",timeZone:"UTC"}).format(new Date(cal.sel+"T12:00:00Z"));
+    $("#calView").innerHTML = `<div class="monthhead"><button class="navbtn" type="button" data-nav="-1" aria-label="${esc(t("prev"))}">‹</button><h3>${esc(cap(title))}</h3><div style="display:flex;gap:8px"><button class="btn light sm" type="button" data-nav="0">${esc(t("today"))}</button><button class="navbtn" type="button" data-nav="1" aria-label="${esc(t("next"))}">›</button></div></div>
+      <div class="grid">${dows.map(d => `<div class="dow">${esc(d)}</div>`).join("")}${cells}</div>
+      <div class="daylist"><h3>${esc(cap(selTitle))}</h3>${sel.length ? sel.map(e => evRow(e,false)).join("") : `<p class="empty">${esc(t("noEvents"))}</p>`}</div>`;
+  }
+  const notes = [];
+  if (cal.updated) notes.push(`${t("updated")}: ${new Intl.DateTimeFormat(loc(),{dateStyle:"medium",timeStyle:"short",timeZone:TZ}).format(new Date(cal.updated))}`);
+  if (cal.sample) notes.push(t("sampleNote"));
+  $("#calNote").textContent = notes.join(" · ");
+}
+function renderHomeEvents(){
+  const tk = todayKey(), up = cal.events.filter(e => e.key >= tk);
+  const html = n => up.length ? up.slice(0,n).map(e => evRow(e,true)).join("") : `<p class="empty">${esc(t("noUpcoming"))}</p>`;
+  $("#homeEvents").innerHTML = html(4);
+  $("#frameEvents").innerHTML = html(5);
+}
+$("#calView").addEventListener("click", e => {
+  const day = e.target.closest(".day"), nav = e.target.closest("[data-nav]");
+  if (day) { cal.sel = day.dataset.k; cal.y = +cal.sel.slice(0,4); cal.m = +cal.sel.slice(5,7)-1; renderCal(); }
+  if (nav) { const n = +nav.dataset.nav; if (n === 0) initMonth(); else { const d = new Date(Date.UTC(cal.y, cal.m + n, 1)); cal.y = d.getUTCFullYear(); cal.m = d.getUTCMonth(); cal.sel = d.toISOString().slice(0,10); } renderCal(); }
+});
+$("#chips").addEventListener("click", e => { const c = e.target.closest("[data-src]"); if (c) { cal.src = c.dataset.src; renderCal(); } });
+$("#vMonth").addEventListener("click", () => { cal.view = "month"; renderCal(); });
+$("#vList").addEventListener("click", () => { cal.view = "list"; renderCal(); });
+
+$("#lang").addEventListener("click", () => {
+  lang = lang === "es" ? "en" : "es";
+  try { localStorage.setItem("hcflc_lang", lang); } catch(e) {}
+  renderStatic(); renderCal(); renderHomeEvents(); route(false);
+});
+
+initMonth(); renderStatic(); route(false); loadEvents();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "note": "HCFLC events. Add one block per event. Times are Central Time. Remove \"sample\": true from real events.",
+  "events": [
+    {"title": {"en": "HCFLC monthly council meeting", "es": "Junta mensual del Consejo"}, "start": "2026-12-10T18:00:00-06:00", "end": "2026-12-10T19:30:00-06:00", "location": "Hidalgo County Administration Building, Edinburg", "url": "", "sample": true},
+    {"title": {"en": "Holiday community service day", "es": "Día de servicio comunitario navideño"}, "start": "2026-12-19T09:00:00-06:00", "end": "2026-12-19T12:00:00-06:00", "location": "McAllen", "url": "", "sample": true},
+    {"title": {"en": "HCFLC monthly council meeting", "es": "Junta mensual del Consejo"}, "start": "2027-01-14T18:00:00-06:00", "end": "2027-01-14T19:30:00-06:00", "location": "Hidalgo County Administration Building, Edinburg", "url": "", "sample": true},
+    {"title": {"en": "Youth leadership workshop", "es": "Taller de liderazgo juvenil"}, "start": "2027-01-23T10:00:00-06:00", "end": "2027-01-23T13:00:00-06:00", "location": "Edinburg", "url": "", "sample": true},
+    {"title": {"en": "HCFLC monthly council meeting", "es": "Junta mensual del Consejo"}, "start": "2027-02-11T18:00:00-06:00", "end": "2027-02-11T19:30:00-06:00", "location": "Hidalgo County Administration Building, Edinburg", "url": "", "sample": true}
+  ]
+}
