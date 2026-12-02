@@ -7,7 +7,7 @@ website always shows the partners' latest events. Standard library only.
 Usage:  python3 scripts/fetch_calendars.py            (downloads the feeds)
         python3 scripts/fetch_calendars.py file.ics    (reads a local file, for testing)
 """
-import html, json, re, sys, urllib.parse, urllib.request
+import html, json, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -164,10 +164,25 @@ def to_json_events(raw, feed):
     return out
 
 
+import http.cookiejar
+_opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
 def http_get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (HCFLC website calendar; +https://github.com/)",
-                                               "Accept": "application/json, text/calendar, */*"})
-    return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+    """GET with cookies, following any redirect (some sites answer 307 first)."""
+    for _ in range(6):
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 HCFLC-calendar",
+            "Accept": "application/json, text/calendar, text/html;q=0.8, */*;q=0.5"})
+        try:
+            return _opener.open(req, timeout=60).read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            loc = e.headers.get("Location")
+            if e.code in (301, 302, 303, 307, 308) and loc:
+                url = urllib.parse.urljoin(url, loc.replace("webcal://", "https://"))
+                continue
+            raise
+    raise RuntimeError("too many redirects")
 
 
 def fetch_tec(feed):
