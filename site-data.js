@@ -32,6 +32,7 @@ window.SITE = {
 
   /* Other Valley calendars without an automatic feed: shown as links on the Calendar page. */
   moreCalendars: [
+    { name: "Workforce Solutions",                 url: "https://www.wfsolutions.org/my-wfs/calendar-of-events.html" },
     { name: "Greater Mission Chamber of Commerce", url: "https://members.missionchamber.com/events/calendar/" },
     { name: "Edinburg Chamber of Commerce",        url: "https://member.edinburg.com/events" },
     { name: "Weslaco Area Chamber of Commerce",    url: "https://www.weslaco.com/" },
