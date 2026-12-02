@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:25-06:00",
+ "updated": "2026-12-02T00:16-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -16,13 +16,13 @@
    "source": "experience",
    "name": "Experience McAllen",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 31
+   "count": 29
   },
   {
    "source": "heywago",
@@ -31,33 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Taylor and Taylor Global Consulting Inc. – Ribbon Cutting",
-   "start": "2026-12-01T16:00:00-06:00",
-   "end": "2026-12-01T17:00:00-06:00",
-   "allDay": false,
-   "location": "7017 N 10th St., Suite 300, McAllen, Tx 78504, McAllen",
-   "url": "https://mcallenchamber.com/event/taylor-and-taylor-global-consulting-inc-ribbon-cutting/",
-   "source": "mcchamber"
-  },
-  {
-   "title": "Luxor Plaza – Ribbon Cutting",
-   "start": "2026-12-01T18:00:00-06:00",
-   "end": "2026-12-01T19:00:00-06:00",
-   "allDay": false,
-   "location": "2800 Buddy Owens Blvd., McAllen Tx, McAllen",
-   "url": "https://mcallenchamber.com/event/luxor-plaza-ribbon-cutting/",
-   "source": "mcchamber"
-  },
-  {
-   "title": "René Vaca & That Mexican OT in McAllen | Dec. 1, 2026",
-   "start": "2026-12-01T20:00:00-06:00",
-   "end": "2026-12-01T20:00:00-06:00",
-   "allDay": false,
-   "location": "McAllen Performing Arts Center, McAllen",
-   "url": "https://experiencemcallen.com/event/rene-vaca-that-mexican-ot-mcallen-2026/",
-   "source": "experience"
-  },
   {
    "title": "Latina Hope",
    "start": "2026-12-02T09:00:00-06:00",
