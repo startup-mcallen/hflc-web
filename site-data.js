@@ -44,20 +44,26 @@ window.SITE = {
   flcConnect: "https://startup-mcallen.github.io/flc-connect/",
   annualReport: "",            // link to the annual report PDF
 
-  /* Council members. group: "officer" (shown first) or "member". */
+  /* Council members, in the order shown.
+     group: "officer" (shown first), "committee" (committee leads) or "member".
+     photo: file name inside assets/members/ (leave "" to show a placeholder). */
   members: [
-    { name: "", role: { en: "Chair",          es: "Presidente" },      group: "officer", photo: "" },
-    { name: "", role: { en: "Vice Chair",     es: "Vicepresidente" },  group: "officer", photo: "" },
-    { name: "", role: { en: "Secretary",      es: "Secretario(a)" },   group: "officer", photo: "" },
-    { name: "", role: { en: "Treasurer",      es: "Tesorero(a)" },     group: "officer", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
-    { name: "", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" }
+    { name: "Skyler Howell", role: { en: "Chair", es: "Presidente" }, group: "officer", photo: "skyler-howell.jpg" },
+    { name: "Omar Mendiola", role: { en: "Vice Chair", es: "Vicepresidente" }, group: "officer", photo: "omar-mendiola.jpg" },
+    { name: "Lizette Galaviz", role: { en: "Secretary", es: "Secretaria" }, group: "officer", photo: "" },
+    { name: "Isabella Zapata", role: { en: "Outreach Committee Chair", es: "Presidenta, Comité de Difusión" }, group: "committee", photo: "isabella-zapata.jpg" },
+    { name: "Alexis Uscanga", role: { en: "Outreach Committee Vice Chair", es: "Vicepresidente, Comité de Difusión" }, group: "committee", photo: "alexis-uscanga.jpg" },
+    { name: "Osvaldo Grimaldo", role: { en: "Policy Committee Chair", es: "Presidente, Comité de Políticas Públicas" }, group: "committee", photo: "osvaldo-grimaldo.jpg" },
+    { name: "David Martinez", role: { en: "Policy Committee Vice Chair", es: "Vicepresidente, Comité de Políticas Públicas" }, group: "committee", photo: "david-martinez.jpg" },
+    { name: "Genesis Ramirez", role: { en: "Programs Committee Chair", es: "Presidenta, Comité de Programas" }, group: "committee", photo: "genesis-ramirez.jpg" },
+    { name: "Amy De la Hoz", role: { en: "Programs Committee Vice Chair", es: "Vicepresidenta, Comité de Programas" }, group: "committee", photo: "amy-de-la-hoz.jpg" },
+    { name: "Andrik Gonzalez", role: { en: "Research Committee Chair", es: "Presidente, Comité de Investigación" }, group: "committee", photo: "andrik-gonzalez.jpg" },
+    { name: "Gabriel Perez", role: { en: "Research Committee Vice Chair", es: "Vicepresidente, Comité de Investigación" }, group: "committee", photo: "gabriel-perez.jpg" },
+    { name: "Angela Flores", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "angela-flores.jpg" },
+    { name: "Desiree Garcia", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
+    { name: "Laura Garcia", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
+    { name: "Andrei Ibanez", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "andrei-ibanez.jpg" },
+    { name: "Carin Williams", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" }
   ],
 
   /* Youth Resource Guide: one card per topic, each linking to a PDF. */

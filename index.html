@@ -473,7 +473,7 @@ const T = {
   aboutTitle:"Sobre el Consejo", aboutLead:"El Hidalgo County Future Leaders Council invierte en los jóvenes que dirigirán el Valle del Río Grande en el futuro.",
   missionT:"Nuestra misión", visionT:"Nuestra visión",
   councilTitle:"Conoce al Consejo", councilLead:"Los miembros que dirigen el Hidalgo County Future Leaders Council.",
-  officers:"Mesa directiva", members:"Miembros del Consejo", nameSoon:"Nombre por confirmar",
+  officers:"Mesa directiva", committees:"Líderes de comité", members:"Miembros del Consejo", nameSoon:"Nombre por confirmar",
   calTitle:"Calendario de eventos del Valle", calLead:"Eventos de todo el Valle del Río Grande de Explore McAllen, la Cámara de Comercio de McAllen, Workforce Solutions y más, actualizados automáticamente, junto con las juntas del Consejo.",
   month:"Mes", list:"Lista", all:"Todos", moreCal:"Más calendarios del Valle",
   today:"Hoy", noEvents:"No hay eventos este día.", noUpcoming:"No hay próximos eventos.", allDay:"Todo el día", details:"Detalles",
@@ -503,7 +503,7 @@ const T = {
  en: {
   heroTitle:"Investing in|Hidalgo County's|next generation of leaders",
   nav_home:"Home", nav_about:"About", nav_council:"Our Council", nav_calendar:"Calendar", nav_initiatives:"Initiatives", nav_transparency:"Transparency", nav_contact:"Contact",
-  officers:"Officers", members:"Council members", nameSoon:"Name to be confirmed",
+  officers:"Officers", committees:"Committee leads", members:"Council members", nameSoon:"Name to be confirmed",
   all:"All", today:"Today", noEvents:"No events on this day.", noUpcoming:"No upcoming events.", allDay:"All day", details:"Details",
   sampleNote:"The HCFLC meetings shown are samples until the real dates are set.",
   updated:"Valley events updated", prev:"Previous month", next:"Next month",
@@ -622,10 +622,11 @@ function renderPeople(){
   const sil = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.8-4.6 4.3-7 8.5-7s7.7 2.4 8.5 7z"/></svg>';
   const one = m => { const ph = m.photo ? `<img src="assets/members/${esc(m.photo)}" alt="${esc(m.name)}" loading="lazy">` : sil;
     return `<div class="person"><div class="ph">${ph}</div><div class="nm${m.name?"":" tbc"}">${esc(m.name || t("nameSoon"))}</div><div class="rl">${esc(L(m.role))}</div></div>`; };
-  const ms = S.members || [], off = ms.filter(m => m.group === "officer"), mem = ms.filter(m => m.group !== "officer");
-  $("#people").innerHTML =
-    (off.length ? `<h2 class="group-t">${esc(t("officers"))}</h2><div class="people">${off.map(one).join("")}</div>` : "") +
-    (mem.length ? `<h2 class="group-t">${esc(t("members"))}</h2><div class="people">${mem.map(one).join("")}</div>` : "");
+  const ms = S.members || [];
+  $("#people").innerHTML = [["officer","officers"],["committee","committees"],["member","members"]].map(([g,k]) => {
+    const list = ms.filter(m => (m.group || "member") === g);
+    return list.length ? `<h2 class="group-t">${esc(t(k))}</h2><div class="people">${list.map(one).join("")}</div>` : "";
+  }).join("");
 }
 
 function renderMinutes(){
