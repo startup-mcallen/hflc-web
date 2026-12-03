@@ -119,6 +119,29 @@ html[lang=en] .langsw .l-en,html[lang=es] .langsw .l-es{font-weight:800;opacity:
 .band.after{padding-top:clamp(30px,4vw,48px)}
 .band.tight{padding-top:0}
 
+/* about, news, gallery */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.stat b{display:block;font:800 clamp(28px,3.4vw,40px)/1.05 var(--sans);color:var(--navy);letter-spacing:-.03em}
+.stat span{font-size:14px;color:var(--muted)}
+.photo{margin:0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.photo img{width:100%;height:100%;min-height:260px;object-fit:cover;flex:1}
+.photo figcaption{font-size:13px;color:var(--muted);padding:10px 14px}
+.news{display:grid;gap:12px}
+.newsitem{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none}
+.newsitem:hover{border-color:#c9ccd3}
+.newsitem .src{font:700 12.5px var(--sans);color:var(--bronze)}
+.newsitem .tt{font:700 16.5px/1.35 var(--sans);color:var(--navy);grid-column:1}
+.newsitem .go{grid-row:1/3;grid-column:2;font:600 14px var(--sans);color:var(--royal);white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;background:#e9eae6;aspect-ratio:4/3}
+.gallery figure.tall{grid-row:span 2;aspect-ratio:auto}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.strip{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px}
+.strip img{width:100%;height:280px;object-fit:cover;border-radius:14px;display:block}
+.video .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.video .ph{z-index:1}
+
 /* council */
 .group-t{font:700 15px var(--sans);color:var(--muted);margin:0 0 18px;display:flex;align-items:center;gap:14px;letter-spacing:0}
 .group-t::after{content:"";flex:1;height:1px;background:var(--line)}
@@ -221,6 +244,10 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
 }
 @media (max-width:900px){
   .grid3,.split{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip{grid-template-columns:1fr 1fr}.strip img:first-child{grid-column:1/-1}
+  .strip img{height:200px}
   footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   footer .fcol1{grid-column:1/-1}
 }
@@ -241,6 +268,8 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
   .grid{gap:3px}
   .evrow{grid-template-columns:minmax(0,1fr);gap:4px}
   .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+  .newsitem{grid-template-columns:minmax(0,1fr)}.newsitem .go{grid-row:auto;grid-column:1}
+  .gallery{gap:8px}
   footer .wrap{grid-template-columns:minmax(0,1fr)}
   .calbar{flex-direction:column;align-items:stretch}
   .seg{align-self:flex-start}
@@ -275,10 +304,10 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
     <div class="wrap">
       <span class="pill"><span class="d"></span>Learn · Serve · Lead</span>
       <h1 id="heroTitle"><span>Investing in</span> <span>Hidalgo County's</span> <span>next generation of leaders</span></h1>
-      <p class="sub" data-t="heroLead">A county-led civic leadership initiative connecting young adults to local government, public service and opportunity across the Rio Grande Valley.</p>
+      <p class="sub" data-t="heroLead">A proactive, young-adult-led council passionate about serving the community, connecting the next generation of leaders to local government and opportunity across Hidalgo County.</p>
       <div class="actions">
-        <a class="btn primary" href="#contact" data-t="getInvolved">Get involved</a>
-        <a class="btn light" href="#council" data-t="meetCouncil">Meet the Council</a>
+        <a class="btn primary" href="#contact" data-t="contactUs">Contact us</a>
+        <a class="btn light" href="#about" data-t="learnAbout">Learn more about us</a>
       </div>
       <div class="showcase">
         <div class="tabs" role="tablist" aria-label="Preview">
@@ -310,7 +339,15 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
   <div class="band tight">
     <div class="wrap split">
       <div class="card"><h2 data-t="upcoming">Upcoming events in the Valley</h2><div id="homeEvents"></div><a class="btn light sm" href="#calendar" style="margin-top:16px;align-self:flex-start" data-t="fullCal">See the full calendar</a></div>
-      <div class="card"><h2 data-t="whoWeAre">Who we are</h2><p data-t="mission" style="flex:0">A hybrid, county-led civic leadership initiative created to invest in the next generation of community leaders — connecting young adults to local government, civic engagement, and regional opportunity, and working to retain, attract, develop, and empower young talent across the Rio Grande Valley.</p><a class="btn dark sm" href="#about" style="margin-top:18px;align-self:flex-start" data-t="learnMore">Learn about the Council</a></div>
+      <div class="card"><h2 data-t="whoWeAre">Who we are</h2><p data-t="mission" style="flex:0">The mission of the Hidalgo County Future Leaders Council is to build a pipeline of young civic, professional, and community leaders by connecting them to local government, giving them opportunities to contribute to county initiatives, providing youth-informed insight to county leadership, and empowering them to help shape the future of Hidalgo County.</p><a class="btn dark sm" href="#about" style="margin-top:18px;align-self:flex-start" data-t="learnMore">Learn about the Council</a></div>
+    </div>
+  </div>
+
+  <div class="band tight">
+    <div class="wrap">
+      <div class="head"><h2 data-t="inAction">The Council in action</h2><p class="sub" data-t="inActionSub">Summits, research, service and community events across Hidalgo County.</p></div>
+      <div class="strip"><img src="assets/photos/summit-presentation.jpg" alt="Inaugural summit presentation"><img src="assets/photos/vision-board.jpg" alt="Members presenting a Hidalgo County 2040 vision board"><img src="assets/photos/trunk-or-treat.jpg" alt="Council members at a community Halloween event"></div>
+      <div style="text-align:center;margin-top:18px"><a class="btn light sm" href="#news" data-t="seeNews">See news &amp; photos</a></div>
     </div>
   </div>
 
@@ -330,20 +367,39 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
 
 <!-- ABOUT -->
 <section class="page" id="p-about">
-  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_about">About</span></span><h1 data-t="aboutTitle">About the Council</h1><p class="sub" data-t="aboutLead">The Hidalgo County Future Leaders Council invests in the young people who will lead the Rio Grande Valley tomorrow.</p></div></div>
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_about">About</span></span><h1 data-t="aboutTitle">About the Council</h1><p class="sub" data-t="aboutLead">A young-adult-led civic leadership initiative, recognized by the Hidalgo County Commissioners Court.</p></div></div>
   <div class="band after">
-    <div class="wrap split">
-      <div class="card">
-        <div class="statement"><h3 data-t="missionT">Our mission</h3><p data-t="mission">A hybrid, county-led civic leadership initiative created to invest in the next generation of community leaders — connecting young adults to local government, civic engagement, and regional opportunity, and working to retain, attract, develop, and empower young talent across the Rio Grande Valley.</p></div>
-        <div class="statement" style="margin-bottom:0"><h3 data-t="visionT">Our vision</h3><p data-t="vision">To help transform Hidalgo County into a premier destination for young people — cultivating professional opportunities, developing local talent, and enhancing quality of life — so the region keeps its next generation and attracts young professionals from across Texas.</p></div>
+    <div class="wrap">
+      <div class="stats" id="stats"></div>
+      <div class="split" style="margin-top:18px">
+        <div class="card">
+          <h2 data-t="storyT">Our story</h2>
+          <p style="flex:0" data-t="storyP1">On September 15, 2026, the Hidalgo County Commissioners Court passed a resolution recognizing and supporting the Hidalgo County Future Leaders Council as a young-adult-led civic leadership initiative.</p>
+          <p style="flex:0" data-t="storyP2">The Council supports County Judge Richard F. Cortez's long-term goal of improving quality of life by retaining, attracting, developing and empowering young talent in Hidalgo County. Its first program year focuses on youth retention and attraction, civic engagement, regional opportunity and quality of life.</p>
+        </div>
+        <figure class="photo"><img src="assets/photos/council-with-judge.jpg" alt="Council members with Hidalgo County Judge Richard F. Cortez" loading="lazy"><figcaption data-t="capJudge">The Council with Hidalgo County Judge Richard F. Cortez at its inaugural summit.</figcaption></figure>
       </div>
-      <div class="card">
-        <h3>Learn · Serve · Lead</h3>
-        <p style="flex:0" data-t="learnP">Young adults learn how local government works, directly from the people and offices that serve Hidalgo County.</p>
-        <p style="flex:0" data-t="serveP">Members put that knowledge to work through service projects and civic engagement in their own communities.</p>
-        <p style="flex:0" data-t="leadP">The Council prepares members to become the next leaders of the Valley's boards, businesses and public offices.</p>
-        <div class="linkrow" style="margin-top:14px"><a class="btn dark sm" href="#council" data-t="meetCouncil">Meet the Council</a><a class="btn light sm" href="#transparency" data-t="nav_transparency">Transparency</a></div>
+      <div class="split" style="margin-top:18px">
+        <div class="card">
+          <div class="statement"><h3 data-t="missionT">Our mission</h3><p data-t="mission">The mission of the Hidalgo County Future Leaders Council is to build a pipeline of young civic, professional, and community leaders by connecting them to local government, giving them opportunities to contribute to county initiatives, providing youth-informed insight to county leadership, and empowering them to help shape the future of Hidalgo County.</p></div>
+          <div class="statement" style="margin-bottom:0"><h3 data-t="visionT">Our vision</h3><p data-t="vision">To help transform Hidalgo County into a premier destination for young people — cultivating professional opportunities, developing local talent, and enhancing quality of life — so the region keeps its next generation and attracts young professionals from across Texas.</p></div>
+        </div>
+        <div class="card">
+          <h3 data-t="countyT">Our relationship with Hidalgo County</h3>
+          <p style="flex:0" data-t="countyP1">The Council gathers young adults' perspectives through surveys, listening sessions and community outreach, and shares its findings and recommendations with the Commissioners Court and the County Judge's Office.</p>
+          <p style="flex:0" data-t="countyP2">Its recommendations are advisory: they are non-binding and do not represent official County policy.</p>
+          <div class="linkrow" style="margin-top:10px"><a class="btn dark sm" href="docs/hcflc-resolution-2026-09-15.pdf" target="_blank" rel="noopener" data-t="readRes">Read the official resolution</a><a class="btn light sm" href="#" data-county target="_blank" rel="noopener" data-t="countySite">Hidalgo County website ↗</a></div>
+        </div>
       </div>
+    </div>
+  </div>
+  <div class="band tight" id="transparency">
+    <div class="wrap">
+      <div class="head"><h2 data-t="transTitle">Transparency</h2><p class="sub" data-t="transLead">Meeting minutes and reports are published here so anyone can see the Council's work.</p></div>
+      <h3 data-t="minutesT">Meeting minutes</h3>
+      <div id="minutes"></div>
+      <h3 style="margin-top:34px" data-t="reportsT">Reports</h3>
+      <div id="reports"></div>
     </div>
   </div>
 </section>
@@ -387,15 +443,19 @@ footer .base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap
   </div>
 </section>
 
-<!-- TRANSPARENCY -->
-<section class="page" id="p-transparency">
-  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_transparency">Transparency</span></span><h1 data-t="transTitle">Transparency</h1><p class="sub" data-t="transLead">Meeting minutes and reports are published here so anyone can see the Council's work.</p></div></div>
+<!-- NEWS -->
+<section class="page" id="p-news">
+  <div class="phead"><div class="wrap"><span class="pill"><span class="d"></span><span data-t="nav_news">News</span></span><h1 data-t="newsTitle">News &amp; photos</h1><p class="sub" data-t="newsLead">The Council in the news and at work across Hidalgo County.</p></div></div>
   <div class="band after">
     <div class="wrap">
-      <h2 style="font-size:26px" data-t="minutesT">Meeting minutes</h2>
-      <div id="minutes"></div>
-      <h2 style="font-size:26px;margin-top:48px" data-t="reportsT">Reports</h2>
-      <div id="reports"></div>
+      <h2 style="font-size:26px" data-t="inNews">In the news</h2>
+      <div class="news" id="newsList"></div>
+    </div>
+  </div>
+  <div class="band tight">
+    <div class="wrap">
+      <h2 style="font-size:26px" data-t="photosT">Photos</h2>
+      <div class="gallery" id="gallery"></div>
     </div>
   </div>
 </section>
@@ -456,15 +516,29 @@ const srcName = s => (SRC[s] || {}).name || s;
 const T = {
  es: {
   heroTitle:"Invirtiendo en la próxima|generación de líderes|del condado de Hidalgo",
-  heroLead:"Una iniciativa cívica de liderazgo dirigida por el condado que conecta a los jóvenes adultos con el gobierno local, el servicio público y las oportunidades en todo el Valle del Río Grande.",
-  getInvolved:"Participa", learnMore:"Conoce más del Consejo", meetCouncil:"Conoce al Consejo",
+  heroLead:"Un consejo proactivo, dirigido por jóvenes adultos y apasionado por servir a la comunidad, que conecta a la próxima generación de líderes con el gobierno local y las oportunidades en todo el condado de Hidalgo.",
+  getInvolved:"Participa", learnMore:"Conoce más del Consejo", meetCouncil:"Conoce al Consejo", contactUs:"Contáctanos", learnAbout:"Conoce más de nosotros",
+  inAction:"El Consejo en acción", inActionSub:"Cumbres, investigación, servicio y eventos comunitarios en todo el condado de Hidalgo.", seeNews:"Ver noticias y fotos",
+  aboutLead:"Una iniciativa cívica de liderazgo dirigida por jóvenes adultos, reconocida por la Corte de Comisionados del condado de Hidalgo.",
+  storyT:"Nuestra historia",
+  storyP1:"El 15 de septiembre de 2026, la Corte de Comisionados del condado de Hidalgo aprobó una resolución que reconoce y respalda al Hidalgo County Future Leaders Council como una iniciativa cívica de liderazgo dirigida por jóvenes adultos.",
+  storyP2:"El Consejo apoya la meta a largo plazo del juez del condado Richard F. Cortez de mejorar la calidad de vida reteniendo, atrayendo, desarrollando y empoderando al talento joven del condado de Hidalgo. Su primer año se enfoca en retener y atraer a los jóvenes, la participación cívica, las oportunidades regionales y la calidad de vida.",
+  capJudge:"El Consejo con el juez del condado de Hidalgo, Richard F. Cortez, en su cumbre inaugural.",
+  countyT:"Nuestra relación con el condado de Hidalgo",
+  countyP1:"El Consejo recoge las opiniones de los jóvenes adultos con encuestas, sesiones de escucha y trabajo comunitario, y comparte sus hallazgos y recomendaciones con la Corte de Comisionados y la Oficina del Juez del Condado.",
+  countyP2:"Sus recomendaciones son de carácter consultivo: no son vinculantes y no representan la política oficial del condado.",
+  readRes:"Leer la resolución oficial", countySite:"Sitio del condado de Hidalgo ↗",
+  statMembers:"miembros del Consejo", statCommittees:"comités: Difusión, Políticas, Programas e Investigación", statDate:"15 sep 2026", statRecognized:"reconocido por la Corte de Comisionados", statNews:"notas en los medios",
+  nav_news:"Noticias", newsTitle:"Noticias y fotos", newsLead:"El Consejo en las noticias y trabajando en todo el condado de Hidalgo.", inNews:"En las noticias", photosT:"Fotos", readStory:"Leer la nota",
+  ambT:"Programa de Embajadores FLC", i_amb:"Representa al Consejo en tu escuela o comunidad. Solicitud próximamente.",
+  surveyT:"Encuesta anual FLC", i_survey:"Cuéntanos qué necesitan los jóvenes del condado de Hidalgo.",
   tabVideo:"Presentación", tabEvents:"Eventos del Valle", tabInit:"Iniciativas",
   ourPurpose:"Nuestro propósito", purposeSub:"Tres compromisos guían todo lo que hace el Consejo.",
   learnP:"Los jóvenes adultos aprenden cómo funciona el gobierno local, directamente de las personas y oficinas que sirven al condado de Hidalgo.",
   serveP:"Los miembros ponen ese conocimiento en práctica con proyectos de servicio y participación cívica en sus propias comunidades.",
   leadP:"El Consejo prepara a sus miembros para ser los próximos líderes de las juntas, empresas y oficinas públicas del Valle.",
   upcoming:"Próximos eventos en el Valle", fullCal:"Ver el calendario completo", whoWeAre:"Quiénes somos",
-  mission:"Una iniciativa cívica de liderazgo híbrida, dirigida por el condado, creada para invertir en la próxima generación de líderes comunitarios — conectando a jóvenes adultos con el gobierno local, la participación cívica y las oportunidades de la región, y trabajando para retener, atraer, desarrollar y empoderar al talento joven en todo el Valle del Río Grande.",
+  mission:"La misión del Hidalgo County Future Leaders Council es formar una nueva generación de líderes cívicos, profesionales y comunitarios jóvenes: conectarlos con el gobierno local, darles oportunidades para contribuir a las iniciativas del condado, llevar la perspectiva de los jóvenes a los líderes del condado y empoderarlos para ayudar a dar forma al futuro del condado de Hidalgo.",
   vision:"Ayudar a transformar el condado de Hidalgo en un destino de primer nivel para los jóvenes — cultivando oportunidades profesionales, desarrollando el talento local y mejorando la calidad de vida — para que la región retenga a su próxima generación y atraiga a jóvenes profesionales de todo Texas.",
   ourInitiatives:"Nuestras iniciativas",
   connectP:"Nuestra plataforma gratuita que conecta a estudiantes del Valle con empleos y prácticas locales, según su currículum.",
@@ -502,6 +576,10 @@ const T = {
  },
  en: {
   heroTitle:"Investing in|Hidalgo County's|next generation of leaders",
+  statMembers:"council members", statCommittees:"committees: Outreach, Policy, Programs and Research", statDate:"Sept 15, 2026", statRecognized:"recognized by the Commissioners Court", statNews:"news stories",
+  nav_news:"News", readStory:"Read the story",
+  ambT:"FLC Ambassador Program", i_amb:"Represent the Council at your school or in your community. Application coming soon.",
+  surveyT:"FLC Annual Survey", i_survey:"Tell us what young people in Hidalgo County need.",
   nav_home:"Home", nav_about:"About", nav_council:"Our Council", nav_calendar:"Calendar", nav_initiatives:"Initiatives", nav_transparency:"Transparency", nav_contact:"Contact",
   officers:"Officers", committees:"Committee leads", members:"Council members", nameSoon:"Name to be confirmed",
   all:"All", today:"Today", noEvents:"No events on this day.", noUpcoming:"No upcoming events.", allDay:"All day", details:"Details",
@@ -519,9 +597,9 @@ const T = {
   linkSoon:"Link coming soon", videoSoon:"Introduction video · coming soon", introLabel:"HCFLC introduction"
  }
 };
-const PAGES = ["home","about","council","calendar","initiatives","transparency","contact"];
+const PAGES = ["home","about","council","calendar","initiatives","news","contact"];
 let lang = "en";
-try { lang = localStorage.getItem("hcflc_lang") || ((navigator.language||"").slice(0,2) === "es" ? "es" : "en"); } catch(e) {}
+try { lang = localStorage.getItem("hcflc_lang") || "en"; } catch(e) {}
 if (lang !== "es") lang = "en";
 
 const $ = s => document.querySelector(s);
@@ -536,15 +614,17 @@ const IC = {
   connect:'<path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/><path d="M4 12h16"/>',
   guide:'<path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8 13h8M8 17h5"/>',
   report:'<path d="M5 20V10M10 20V4M15 20v-7M20 20v-4"/>',
-  pod:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'
+  pod:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+  amb:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M17 4l1.5 1.5L21 3"/>',
+  survey:'<path d="M9 4h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12l2 2 4-4M8 17h8"/>'
 };
 const icon = k => `<div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">${IC[k]}</svg></div>`;
 
 /* ---- navigation ---- */
-function current(){ const h = location.hash.slice(1); return PAGES.includes(h) ? h : "home"; }
+function current(){ const h = location.hash.slice(1); return h === "transparency" ? "about" : PAGES.includes(h) ? h : "home"; }
 function renderNav(){
   const links = PAGES.map(p => `<a href="#${p}" data-p="${p}">${esc(t("nav_"+p))}</a>`).join("");
-  $("#nav").innerHTML = links;
+  $("#nav").innerHTML = links + `<a href="${esc(S.flcConnect)}" target="_blank" rel="noopener" class="ext">FLC Connect ↗</a>`;
   $("#footNav").innerHTML = PAGES.map(p => `<li><a href="#${p}">${esc(t("nav_"+p))}</a></li>`).join("") + `<li><a href="${esc(S.flcConnect)}" target="_blank" rel="noopener">FLC Connect</a></li>`;
   markNav();
 }
@@ -560,6 +640,7 @@ function route(scroll){
   markNav();
   document.title = (p === "home" ? "" : t("nav_"+p) + " · ") + "Hidalgo County Future Leaders Council";
   if (scroll) window.scrollTo({top:0});
+  if (location.hash === "#transparency") setTimeout(() => document.getElementById("transparency").scrollIntoView(), 60);
 }
 addEventListener("scroll", () => $("#top").classList.toggle("scrolled", scrollY > 8), {passive:true});
 let jumpTo = "";
@@ -595,16 +676,24 @@ function renderStatic(){
   const vid = (S.video || "").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
   $("#video").innerHTML = vid
     ? `<iframe src="https://www.youtube-nocookie.com/embed/${vid[1]}" title="HCFLC" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`
-    : `<div class="ph"><img src="assets/seal.png" alt=""><span>${esc(t("videoSoon"))}</span></div>`;
+    : `<img class="poster" src="assets/photos/council-group.jpg" alt=""><div class="ph"><img src="assets/seal.png" alt=""><span>${esc(t("videoSoon"))}</span></div>`;
 
   const inits = [
     {k:"connect", h:"FLC Connect", p:t("i_connect"), href:S.flcConnect, ext:true},
     {k:"guide", h:t("guideT"), p:t("i_guide"), href:"#initiatives", jump:"guide"},
     {k:"report", h:t("annualReport"), p:t("i_report"), href:safeUrl(S.annualReport), ext:true},
-    {k:"pod", h:t("podcast"), p:t("i_pod"), href:"#initiatives", jump:"podcast"}
+    {k:"pod", h:t("podcast"), p:t("i_pod"), href:"#initiatives", jump:"podcast"},
+    {k:"amb", h:t("ambT"), p:t("i_amb"), href:safeUrl(S.ambassadorForm), ext:true},
+    {k:"survey", h:t("surveyT"), p:t("i_survey"), href:safeUrl(S.annualSurvey), ext:true}
   ];
   const card = i => `<div class="card">${icon(i.k)}<h3>${esc(i.h)}</h3><p>${esc(i.p)}</p>${i.href ? `<a class="go" href="${esc(i.href)}"${i.ext?' target="_blank" rel="noopener"':''}${i.jump?` data-jump="${i.jump}"`:''}>${esc(t("open"))} →</a>` : `<span class="soon">${esc(t("soon"))}</span>`}</div>`;
-  $("#homeInit").innerHTML = $("#initCards").innerHTML = $("#frameInit").innerHTML = inits.map(card).join("");
+  $("#homeInit").innerHTML = $("#initCards").innerHTML = inits.map(card).join("");
+  $("#frameInit").innerHTML = inits.slice(0,4).map(card).join("");
+  document.querySelectorAll("[data-county]").forEach(a => a.href = S.countySite || "#");
+  $("#stats").innerHTML = [[String((S.members||[]).length), t("statMembers")],["4", t("statCommittees")],[t("statDate"), t("statRecognized")],[String((S.media||[]).length), t("statNews")]]
+    .map(([b,l]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(l)}</span></div>`).join("");
+  $("#newsList").innerHTML = (S.media||[]).map(m => `<a class="newsitem" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener"><span class="src">${esc(m.outlet)}${m.date ? " · " + esc(new Intl.DateTimeFormat(lang==="es"?"es-MX":"en-US",{dateStyle:"medium",timeZone:"UTC"}).format(new Date(m.date+"T12:00:00Z"))) : ""}</span><span class="tt">${esc(m.title)}</span><span class="go">${esc(t("readStory"))} ↗</span></a>`).join("");
+  $("#gallery").innerHTML = (S.photos||[]).map(ph => `<figure${ph.tall?' class="tall"':''}><img src="assets/photos/${esc(ph.file)}" alt="${esc(L(ph.alt))}" loading="lazy"></figure>`).join("");
 
   $("#topics").innerHTML = (S.resourceGuide||[]).map(g => { const u = safeUrl(g.pdf);
     return u ? `<a class="topic" href="${esc(u)}" target="_blank" rel="noopener">${esc(L(g))}<small>${t("pdf")} ↗</small></a>`
@@ -645,7 +734,7 @@ function renderContact(){
   if (S.phone) rows.push([t("phone"), `<a href="tel:${esc(S.phone.replace(/[^\d+]/g,""))}">${esc(S.phone)}</a>`]);
   if (S.address) rows.push([t("address"), esc(S.address)]);
   $("#contactList").innerHTML = rows.map(r => `<li><div class="k">${r[0]}</div><div class="v">${r[1]}</div></li>`).join("");
-  $("#footContact").innerHTML = rows.map(r => `<li>${r[1]}</li>`).join("") + (S.social||[]).filter(s => safeUrl(s.url)).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join("");
+  $("#footContact").innerHTML = rows.map(r => `<li>${r[1]}</li>`).join("") + (S.countySite ? `<li><a href="${esc(S.countySite)}" target="_blank" rel="noopener">Hidalgo County ↗</a></li>` : "") + (S.social||[]).filter(s => safeUrl(s.url)).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join("");
 }
 $("#msgForm").addEventListener("submit", e => {
   e.preventDefault();

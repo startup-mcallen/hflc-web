@@ -10,8 +10,9 @@
 window.SITE = {
 
   email: "flc@co.hidalgo.tx.us",
-  phone: "",
-  address: "",
+  phone: "956-318-2600 ext. 5007",
+  address: "100 E. Cano St., 2nd Floor, Edinburg, TX 78539",
+  countySite: "https://www.hidalgocounty.us/",
 
   /* Intro video: paste the YouTube link here, e.g. "https://www.youtube.com/watch?v=XXXX" */
   video: "",
@@ -44,6 +45,8 @@ window.SITE = {
 
   flcConnect: "https://startup-mcallen.github.io/flc-connect/",
   annualReport: "",            // link to the annual report PDF
+  ambassadorForm: "",          // link to the FLC Ambassador Program application
+  annualSurvey: "",            // link to the FLC Annual Survey
 
   /* Council members, in the order shown.
      group: "officer" (shown first), "committee" (committee leads) or "member".
@@ -65,6 +68,31 @@ window.SITE = {
     { name: "Laura Garcia", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" },
     { name: "Andrei Ibanez", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "andrei-ibanez.jpg" },
     { name: "Carin Williams", role: { en: "Council Member", es: "Miembro del Consejo" }, group: "member", photo: "" }
+  ],
+
+  /* News stories about the Council (newest first). date is optional: YYYY-MM-DD */
+  media: [
+    { outlet: "Texas Border Business", title: "Hidalgo County leaders outline plans for jobs, economic growth and youth retention", url: "https://texasborderbusiness.com/hidalgo-county-leaders-outline-plans-for-jobs-economic-growth-and-youth-retention/" },
+    { outlet: "KRGV", title: "Hidalgo County youth council launches survey on resident concerns over data centers", url: "https://www.krgv.com/news/hidalgo-county-youth-council-launches-survey-on-resident-concerns-over-data-centers/" },
+    { outlet: "Rio Grande Guardian", title: "McAllen Citizens League panel tackles data centers, grid demands and youth retention", url: "https://riograndeguardian.com/stories/mcallen-citizens-league-panel-tackles-data-centers-grid-demands-and-youth-retention,90845" },
+    { outlet: "Rio Grande Guardian", title: "Howell: Newly recognized Hidalgo County Future Leaders Council aims to curb RGV brain drain", url: "https://riograndeguardian.com/stories/howell-newly-recognized-hidalgo-county-future-leaders-council-aims-to-curb-rgv-brain-drain,84828" },
+    { outlet: "Rio Grande Guardian", title: "Hidalgo County Future Leaders Council hosts its first official meeting", url: "https://riograndeguardian.com/stories/hidalgo-county-future-leaders-council-hosts-its-first-official-meeting,85343" },
+    { outlet: "Rio Grande Guardian", title: "Hidalgo County Future Leaders Council officially recognized", url: "https://riograndeguardian.com/stories/hidalgo-county-future-leaders-council-officially-recognized,83883" },
+    { outlet: "KRGV", title: "Hidalgo County commissioners recognize new Future Leaders Council", url: "https://www.krgv.com/news/hidalgo-county-commissioners-recognize-new-future-leaders-council/" },
+    { outlet: "The Mercedes Enterprise", title: "Hidalgo County recognizes Future Leaders Council", url: "https://www.themercedesenterprise.com/2026/09/24/hidalgo-county-recognizes-future-leaders-council/", date: "2026-09-24" }
+  ],
+
+  /* Photo gallery on the News page. Files go in assets/photos/. tall: true for portrait photos. */
+  photos: [
+    { file: "council-with-judge.jpg",   alt: { en: "The Council with County Judge Richard F. Cortez", es: "El Consejo con el juez del condado Richard F. Cortez" } },
+    { file: "trunk-or-treat.jpg",       alt: { en: "Council members at a community Halloween event", es: "Miembros del Consejo en un evento comunitario de Halloween" } },
+    { file: "summit-presentation.jpg",  alt: { en: "Inaugural summit presentation", es: "Presentación en la cumbre inaugural" } },
+    { file: "vision-board.jpg",         alt: { en: "Presenting a Hidalgo County 2040 vision board", es: "Presentando una visión del condado de Hidalgo 2040" } },
+    { file: "council-classroom.jpg",    alt: { en: "Council members at the inaugural summit", es: "Miembros del Consejo en la cumbre inaugural" } },
+    { file: "survey-presentation.jpg",  alt: { en: "Presenting the Council's community survey", es: "Presentando la encuesta comunitaria del Consejo" } },
+    { file: "community-event.jpg",      alt: { en: "Families at a community event", es: "Familias en un evento comunitario" } },
+    { file: "networking.jpg",           alt: { en: "Members in conversation at the summit", es: "Miembros conversando en la cumbre" } },
+    { file: "council-group.jpg",        alt: { en: "The Council's inaugural class", es: "La primera generación del Consejo" } }
   ],
 
   /* Youth Resource Guide: one card per topic, each linking to a PDF. */
