@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:51-06:00",
+ "updated": "2026-12-03T08:27-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "source": "heywago",
@@ -65,6 +65,15 @@
    "allDay": false,
    "location": "McAllen Creative Incubator, McAllen",
    "url": "https://mcallenchamber.com/event/1-million-cups-22/2026-12-09/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Adhonep – Ribbon Cutting",
+   "start": "2026-12-09T18:30:00-06:00",
+   "end": "2026-12-09T19:30:00-06:00",
+   "allDay": false,
+   "location": "300 N. Shary Rd.,  Mission, TX 78572, Mission",
+   "url": "https://mcallenchamber.com/event/adhonep-ribbon-cutting/",
    "source": "mcchamber"
   },
   {
