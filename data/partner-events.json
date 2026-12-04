@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:25-06:00",
+ "updated": "2026-12-04T03:25-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "source": "heywago",
@@ -31,15 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "December Good Day Luncheon",
-   "start": "2026-12-03T11:30:00-06:00",
-   "end": "2026-12-03T13:00:00-06:00",
-   "allDay": false,
-   "location": "Embassy Suites Convention Center, McAllen",
-   "url": "https://mcallenchamber.com/event/december-good-day-luncheon/",
-   "source": "mcchamber"
-  },
   {
    "title": "Frost Cookies with Santa",
    "start": "2026-12-05T10:00:00-06:00",
