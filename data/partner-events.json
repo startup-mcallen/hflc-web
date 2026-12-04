@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:32-06:00",
+ "updated": "2026-12-04T11:17-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "source": "heywago",
@@ -56,6 +56,15 @@
    "allDay": false,
    "location": "McAllen Creative Incubator, McAllen",
    "url": "https://mcallenchamber.com/event/1-million-cups-22/2026-12-09/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "7 Palmas Groundbreaking Ceremony",
+   "start": "2026-12-09T10:00:00-06:00",
+   "end": "2026-12-09T11:00:00-06:00",
+   "allDay": false,
+   "location": "Sharyland Industrial Park, McAllen",
+   "url": "https://mcallenchamber.com/event/7-palmas-groundbreaking-ceremony/",
    "source": "mcchamber"
   },
   {
@@ -164,6 +173,15 @@
    "allDay": false,
    "location": "Calvary Baptist Church, McAllen",
    "url": "https://mcallenchamber.com/event/latina-hope/2027-01-06/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "South Texas Veterinary Care – Ribbon Cutting",
+   "start": "2027-01-08T15:00:00-06:00",
+   "end": "2027-01-08T16:00:00-06:00",
+   "allDay": false,
+   "location": "1305 E Nolana Ave Ste E&F,  McAllen TX 78504, McAllen",
+   "url": "https://mcallenchamber.com/event/south-texas-veterinary-care-ribbon-cutting/",
    "source": "mcchamber"
   },
   {
