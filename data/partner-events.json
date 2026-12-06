@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:16-06:00",
+ "updated": "2026-12-06T03:03-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -10,7 +10,7 @@
    "source": "explore",
    "name": "Explore McAllen",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "experience",
@@ -31,15 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Frost Cookies with Santa",
-   "start": "2026-12-05T10:00:00-06:00",
-   "end": "2026-12-05T12:00:00-06:00",
-   "allDay": false,
-   "location": "Brownsville Financial Center, Brownsville",
-   "url": "https://www.exploremcallen.com/event/frost-cookies-with-santa/",
-   "source": "explore"
-  },
   {
    "title": "Storytelling & Influence Masterclass | McAllen – Be Seen. Be Heard. Be Remembered. Be Too Much.",
    "start": "2026-12-08T18:00:00-06:00",
