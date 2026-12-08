@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:21-06:00",
+ "updated": "2026-12-07T23:01-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -10,7 +10,7 @@
    "source": "explore",
    "name": "Explore McAllen",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "experience",
@@ -102,6 +102,15 @@
    "location": "McAllen Performing Arts Center, McAllen",
    "url": "https://experiencemcallen.com/event/the-nutcracker-rio-grande-valley-ballet-mcallen-2026/2026-12-13/",
    "source": "experience"
+  },
+  {
+   "title": "RGV Cafe + Chill Social (Ages: 20s-30s) – Topic: Social Media Brain Rot",
+   "start": "2026-12-17T18:30:00-06:00",
+   "end": "2026-12-17T20:30:00-06:00",
+   "allDay": false,
+   "location": "Reserva Coffee Roasters, McAllen",
+   "url": "https://www.exploremcallen.com/event/rgv-cafe-chill-social-ages-20s-30s-topic-social-media-brain-rot/",
+   "source": "explore"
   },
   {
    "title": "Winter Nights With Matteo Bocelli",
