@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:27-06:00",
+ "updated": "2026-12-09T05:21-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -10,7 +10,7 @@
    "source": "explore",
    "name": "Explore McAllen",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "experience",
@@ -31,15 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Storytelling & Influence Masterclass | McAllen – Be Seen. Be Heard. Be Remembered. Be Too Much.",
-   "start": "2026-12-08T18:00:00-06:00",
-   "end": "2026-12-08T20:30:00-06:00",
-   "allDay": false,
-   "location": "Cambria Hotel Convention Center",
-   "url": "https://www.exploremcallen.com/event/storytelling-influence-masterclass-mcallen-be-seen-be-heard-be-remembered-be-too-much/",
-   "source": "explore"
-  },
   {
    "title": "1 Million Cups",
    "start": "2026-12-09T09:00:00-06:00",
