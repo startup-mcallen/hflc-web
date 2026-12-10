@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:05-06:00",
+ "updated": "2026-12-10T13:42-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 31
+   "count": 28
   },
   {
    "source": "heywago",
@@ -31,33 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "1 Million Cups",
-   "start": "2026-12-09T09:00:00-06:00",
-   "end": "2026-12-09T10:00:00-06:00",
-   "allDay": false,
-   "location": "McAllen Creative Incubator, McAllen",
-   "url": "https://mcallenchamber.com/event/1-million-cups-22/2026-12-09/",
-   "source": "mcchamber"
-  },
-  {
-   "title": "7 Palmas Groundbreaking Ceremony",
-   "start": "2026-12-09T10:00:00-06:00",
-   "end": "2026-12-09T11:00:00-06:00",
-   "allDay": false,
-   "location": "Sharyland Industrial Park, McAllen",
-   "url": "https://mcallenchamber.com/event/7-palmas-groundbreaking-ceremony/",
-   "source": "mcchamber"
-  },
-  {
-   "title": "Adhonep – Ribbon Cutting",
-   "start": "2026-12-09T18:30:00-06:00",
-   "end": "2026-12-09T19:30:00-06:00",
-   "allDay": false,
-   "location": "300 N. Shary Rd.,  Mission, TX 78572, Mission",
-   "url": "https://mcallenchamber.com/event/adhonep-ribbon-cutting/",
-   "source": "mcchamber"
-  },
   {
    "title": "Fizz the Season",
    "start": "2026-12-10T17:30:00-06:00",
