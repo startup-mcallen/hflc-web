@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:21-06:00",
+ "updated": "2026-12-09T21:05-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -16,7 +16,7 @@
    "source": "experience",
    "name": "Experience McAllen",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "source": "mcchamber",
@@ -183,6 +183,15 @@
    "location": "McAllen Creative Incubator, McAllen",
    "url": "https://mcallenchamber.com/event/1-million-cups-22/2027-01-13/",
    "source": "mcchamber"
+  },
+  {
+   "title": "Wedding Fair RGV 2027 – McAllen Bridal Expo",
+   "start": "2027-01-17T12:00:00-06:00",
+   "end": "2027-01-17T17:00:00-06:00",
+   "allDay": false,
+   "location": "McAllen Performing Arts Center, McAllen",
+   "url": "https://experiencemcallen.com/event/wedding-fair-rgv-mcallen-2027/",
+   "source": "experience"
   },
   {
    "title": "Winter Texan Expo 2027 in McAllen, TX",
