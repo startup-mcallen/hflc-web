@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:42-06:00",
+ "updated": "2026-12-11T04:15-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "source": "heywago",
@@ -31,15 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Fizz the Season",
-   "start": "2026-12-10T17:30:00-06:00",
-   "end": "2026-12-10T21:00:00-06:00",
-   "allDay": false,
-   "location": "1200 Ash Avenue McAllen TX 78501, McAllen",
-   "url": "https://mcallenchamber.com/event/fizz-the-season/",
-   "source": "mcchamber"
-  },
   {
    "title": "Comedian DoKnow & Friends LIVE",
    "start": "2026-12-11T18:00:00-06:00",
