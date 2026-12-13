@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:08-06:00",
+ "updated": "2026-12-13T07:28-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -16,7 +16,7 @@
    "source": "experience",
    "name": "Experience McAllen",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "source": "mcchamber",
@@ -31,15 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "The Nutcracker in McAllen 2026 | Rio Grande Valley Ballet",
-   "start": "2026-12-12T15:00:00-06:00",
-   "end": "2026-12-12T17:00:00-06:00",
-   "allDay": false,
-   "location": "McAllen Performing Arts Center, McAllen",
-   "url": "https://experiencemcallen.com/event/the-nutcracker-rio-grande-valley-ballet-mcallen-2026/2026-12-12/",
-   "source": "experience"
-  },
   {
    "title": "The Nutcracker in McAllen 2026 | Rio Grande Valley Ballet",
    "start": "2026-12-13T15:00:00-06:00",
