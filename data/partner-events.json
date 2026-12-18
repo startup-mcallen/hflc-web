@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:22-06:00",
+ "updated": "2026-12-18T09:00-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -10,7 +10,7 @@
    "source": "explore",
    "name": "Explore McAllen",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "experience",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "source": "heywago",
@@ -31,15 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "RGV Cafe + Chill Social (Ages: 20s-30s) – Topic: Social Media Brain Rot",
-   "start": "2026-12-17T18:30:00-06:00",
-   "end": "2026-12-17T20:30:00-06:00",
-   "allDay": false,
-   "location": "Reserva Coffee Roasters, McAllen",
-   "url": "https://www.exploremcallen.com/event/rgv-cafe-chill-social-ages-20s-30s-topic-social-media-brain-rot/",
-   "source": "explore"
-  },
   {
    "title": "Winter Nights With Matteo Bocelli",
    "start": "2026-12-19T20:00:00-06:00",
@@ -110,6 +101,15 @@
    "allDay": false,
    "location": "1305 E Nolana Ave Ste E&F,  McAllen TX 78504, McAllen",
    "url": "https://mcallenchamber.com/event/south-texas-veterinary-care-ribbon-cutting/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "January Link-Up",
+   "start": "2027-01-12T11:30:00-06:00",
+   "end": "2027-01-12T13:00:00-06:00",
+   "allDay": false,
+   "location": "The Old Church, McAllen",
+   "url": "https://mcallenchamber.com/event/january-link-up/",
    "source": "mcchamber"
   },
   {
