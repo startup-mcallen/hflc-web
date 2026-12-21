@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:34-06:00",
+ "updated": "2026-12-20T23:40-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -16,7 +16,7 @@
    "source": "experience",
    "name": "Experience McAllen",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "mcchamber",
@@ -120,6 +120,15 @@
    "location": "7713 North 10th Street, McAllen, TX 78504, McAllen",
    "url": "https://mcallenchamber.com/event/andys-frozen-custard-grand-opening-ribbon-cutting/",
    "source": "mcchamber"
+  },
+  {
+   "title": "2027 Texas Association of Fairs & Events Convention",
+   "start": "2027-01-08",
+   "end": "",
+   "allDay": true,
+   "location": "McAllen Convention Center, McAllen",
+   "url": "https://experiencemcallen.com/event/tafe-convention-mcallen-2027/",
+   "source": "experience"
   },
   {
    "title": "South Texas Veterinary Care – Ribbon Cutting",
