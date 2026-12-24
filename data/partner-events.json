@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:29-06:00",
+ "updated": "2026-12-24T12:45-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -22,7 +22,7 @@
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "heywago",
@@ -119,6 +119,15 @@
    "allDay": false,
    "location": "1305 E Nolana Ave Ste E&F,  McAllen TX 78504, McAllen",
    "url": "https://mcallenchamber.com/event/south-texas-veterinary-care-ribbon-cutting/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "LivSmart Studios by Hilton Groundbreaking",
+   "start": "2027-01-12T10:00:00-06:00",
+   "end": "2027-01-12T11:00:00-06:00",
+   "allDay": false,
+   "location": "1001 S. 29th St., McAllen, Tx, McAllen",
+   "url": "https://mcallenchamber.com/event/livsmart-studios-by-hilton-groundbreaking/",
    "source": "mcchamber"
   },
   {
