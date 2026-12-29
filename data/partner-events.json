@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:57-06:00",
+ "updated": "2026-12-29T06:32-06:00",
  "feeds": [
   {
    "source": "wfs",
@@ -10,19 +10,19 @@
    "source": "explore",
    "name": "Explore McAllen",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "experience",
    "name": "Experience McAllen",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "source": "mcchamber",
    "name": "McAllen Chamber of Commerce",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "source": "heywago",
@@ -31,33 +31,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Nutcracker Magical Christmas Ballet",
-   "start": "2026-12-28T15:00:00-06:00",
-   "end": "2026-12-28T17:00:00-06:00",
-   "allDay": false,
-   "location": "McAllen Performing Arts Center, McAllen",
-   "url": "https://www.exploremcallen.com/event/nutcracker-magical-christmas-ballet/2026-12-28/1/",
-   "source": "explore"
-  },
-  {
-   "title": "Nutcracker Magical Christmas Ballet",
-   "start": "2026-12-28T19:00:00-06:00",
-   "end": "2026-12-28T21:00:00-06:00",
-   "allDay": false,
-   "location": "McAllen Performing Arts Center, McAllen",
-   "url": "https://www.exploremcallen.com/event/nutcracker-magical-christmas-ballet/2026-12-28/2/",
-   "source": "explore"
-  },
-  {
-   "title": "Nutcracker Magical Christmas Ballet | McAllen 2026",
-   "start": "2026-12-28T19:00:00-06:00",
-   "end": "2026-12-28T19:00:00-06:00",
-   "allDay": false,
-   "location": "McAllen Performing Arts Center, McAllen",
-   "url": "https://experiencemcallen.com/event/nutcracker-magical-christmas-ballet-2/",
-   "source": "experience"
-  },
   {
    "title": "John Milton",
    "start": "2027-01-01T20:00:00-06:00",
@@ -93,6 +66,15 @@
    "location": "7713 North 10th Street, McAllen, TX 78504, McAllen",
    "url": "https://mcallenchamber.com/event/andys-frozen-custard-grand-opening-ribbon-cutting/",
    "source": "mcchamber"
+  },
+  {
+   "title": "RGV Upscale Speed Dating (Ages: Late 20s – Early 40s)",
+   "start": "2027-01-07T19:00:00-06:00",
+   "end": "2027-01-07T21:00:00-06:00",
+   "allDay": false,
+   "location": "LUMA Cocktail Lounge, McAllen",
+   "url": "https://www.exploremcallen.com/event/rgv-upscale-speed-dating-ages-late-20s-early-40s-2/",
+   "source": "explore"
   },
   {
    "title": "2027 Texas Association of Fairs & Events Convention",
@@ -515,6 +497,15 @@
    "allDay": false,
    "location": "McAllen Creative Incubator, McAllen",
    "url": "https://mcallenchamber.com/event/1-million-cups-22/2028-01-12/",
+   "source": "mcchamber"
+  },
+  {
+   "title": "Latina Hope",
+   "start": "2028-02-02T09:00:00-06:00",
+   "end": "2028-02-02T11:00:00-06:00",
+   "allDay": false,
+   "location": "Calvary Baptist Church, McAllen",
+   "url": "https://mcallenchamber.com/event/latina-hope/2028-02-02/",
    "source": "mcchamber"
   }
  ]
